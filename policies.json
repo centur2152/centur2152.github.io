@@ -189,7 +189,27 @@
         6,
         7
       ]
-    }
+    },
+    "display_metrics": [
+      {
+        "label": "歷屆累計興辦",
+        "value": 128914,
+        "reference_target": 250000,
+        "unit": "戶",
+        "note": "2026/10/31｜2032興辦目標",
+        "source_index": 6,
+        "kind": "target"
+      },
+      {
+        "label": "歷屆累計完工",
+        "value": 47687,
+        "reference_target": 250000,
+        "unit": "戶",
+        "note": "2026/10/31｜對照興辦目標，非完工承諾",
+        "source_index": 6,
+        "kind": "comparison"
+      }
+    ]
   },
   {
     "id": "leasing",
@@ -283,7 +303,18 @@
         6,
         7
       ]
-    }
+    },
+    "display_metrics": [
+      {
+        "label": "全國有效契約",
+        "value": 118923,
+        "reference_target": 250000,
+        "unit": "戶",
+        "note": "2026/10/31｜2032目標",
+        "source_index": 6,
+        "kind": "target"
+      }
+    ]
   },
   {
     "id": "rent",
@@ -372,7 +403,27 @@
         5,
         7
       ]
-    }
+    },
+    "display_metrics": [
+      {
+        "label": "公告租金補貼戶數",
+        "value": 937336,
+        "reference_target": 500000,
+        "unit": "戶",
+        "note": "2026/08/14｜原數量門檻；非2032最終結果",
+        "source_index": 3,
+        "kind": "target"
+      },
+      {
+        "label": "較近期照顧戶數",
+        "value": 750000,
+        "reference_target": null,
+        "unit": "戶",
+        "note": "2026/11/24｜約數；與前列口徑未確認一致",
+        "source_index": 7,
+        "kind": "comparison"
+      }
+    ]
   },
   {
     "id": "tax",
@@ -530,7 +581,27 @@
         1,
         2
       ]
-    }
+    },
+    "display_metrics": [
+      {
+        "label": "兩年專款預算",
+        "value": 100,
+        "reference_target": 100,
+        "unit": "億元",
+        "note": "2025–2026｜對照原百億規模，非獨立基金證明",
+        "source_index": 2,
+        "kind": "comparison"
+      },
+      {
+        "label": "累計費用申報",
+        "value": 30.85,
+        "reference_target": 100,
+        "unit": "億元",
+        "note": "截至2026/06｜對照專款，非核付率或療效",
+        "source_index": 2,
+        "kind": "comparison"
+      }
+    ]
   },
   {
     "id": "cancer-mortality",
