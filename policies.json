@@ -42,7 +42,12 @@
       "source_indices": [
         2
       ]
-    }
+    },
+    "bulletin_topic": 6,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "本任行動"
   },
   {
     "id": "housing",
@@ -209,7 +214,12 @@
         "source_index": 6,
         "kind": "comparison"
       }
-    ]
+    ],
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "leasing",
@@ -314,7 +324,12 @@
         "source_index": 6,
         "kind": "target"
       }
-    ]
+    ],
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "rent",
@@ -423,7 +438,12 @@
         "source_index": 7,
         "kind": "comparison"
       }
-    ]
+    ],
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "tax",
@@ -469,7 +489,12 @@
       "source_indices": [
         2
       ]
-    }
+    },
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "nurse",
@@ -541,7 +566,12 @@
         4,
         5
       ]
-    }
+    },
+    "bulletin_topic": 6,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "本任行動"
   },
   {
     "id": "cancer-fund",
@@ -601,7 +631,12 @@
         "source_index": 2,
         "kind": "comparison"
       }
-    ]
+    ],
+    "bulletin_topic": 6,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "本任行動"
   },
   {
     "id": "cancer-mortality",
@@ -641,7 +676,12 @@
         1,
         2
       ]
-    }
+    },
+    "bulletin_topic": 6,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "待查"
   },
   {
     "id": "ltc",
@@ -680,7 +720,12 @@
       "source_indices": [
         2
       ]
-    }
+    },
+    "bulletin_topic": 6,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "mental",
@@ -713,7 +758,12 @@
       "source_indices": [
         1
       ]
-    }
+    },
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "待查"
   },
   {
     "id": "childcare",
@@ -759,7 +809,12 @@
         2,
         3
       ]
-    }
+    },
+    "bulletin_topic": 5,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "industry",
@@ -806,7 +861,12 @@
         2,
         3
       ]
-    }
+    },
+    "bulletin_topic": 7,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "就職演說；競選主題對照",
+    "bulletin_topic_label": "經濟創新與產業",
+    "attribution_filter": "待查"
   },
   {
     "id": "cptpp",
@@ -846,7 +906,12 @@
         1,
         2
       ]
-    }
+    },
+    "bulletin_topic": 7,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "就職演說；競選主題對照",
+    "bulletin_topic_label": "經濟創新與產業",
+    "attribution_filter": "跨任期"
   },
   {
     "id": "fraud",
@@ -879,6 +944,417 @@
       "source_indices": [
         1
       ]
-    }
+    },
+    "bulletin_topic": 10,
+    "review_version": "3.3（沿用）",
+    "commitment_source_type": "既有競選／政策來源；公報主題對照",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "待查"
+  },
+  {
+    "id": "highschool",
+    "cat": "青年教育",
+    "title": "高中職免學費",
+    "goal": "擴大高中職免學費適用範圍。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2024/02 起取消原所得限制，公私立高中職符合資格者免繳學費。",
+    "date": "2024/02",
+    "check": "不包括所有雜費；重讀及私校獨招等例外須依規定。任內實際受益人數與新增措施待核。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "行政院｜教育平權方案",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/39863a8a-a8a6-4e3d-bd1c-b6c587cb3f9e",
+        "date": "2023/06/29（核定）；2024/02（施行）",
+        "proof": "教育補助三項措施在就職前已啟動。"
+      },
+      {
+        "name": "教育部國教署｜高中職免學費問答",
+        "url": "https://www.k12ea.gov.tw/Tw/Unique/FAQDetail?Keywords=&cate1_id=C0C06A62-A856-48BB-A410-9E9C361BE503&filter=C49CFCC1-11D8-49BD-AFB8-95856E82E58D&page=0",
+        "date": "官方政策頁",
+        "proof": "確認2024年2月上路。"
+      },
+      {
+        "name": "立法院預算中心｜教育預算評估",
+        "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56112&pid=255091",
+        "date": "2025/09",
+        "proof": "確認政策沿革及適用例外。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023/06/29 核定、2024/02 施行，均在就任前；本任延續。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "就職前已上路，任內延續",
+      "documented": "2024/02 起取消原所得限制，公私立高中職符合資格者免繳學費。",
+      "remaining_or_unknown": "不包括所有雜費；重讀及私校獨招等例外須依規定。任內實際受益人數與新增措施待核。",
+      "term": "2023/06/29 核定、2024/02 施行，均在就任前；本任延續。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 5,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "就任前上路"
+  },
+  {
+    "id": "private-tuition",
+    "cat": "青年教育",
+    "title": "私立大專學雜費每年3.5萬元",
+    "goal": "減輕私立大專學生每年學雜費負擔3.5萬元。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2024/02 起符合資格者每學期最高減免17,500元；2026/05 宣布持續補助。",
+    "date": "2026/05/27（延續政策）",
+    "check": "3.5萬元是年度上限，不等於每名學生均取得全額；實際核撥及任內新增受益人數待查。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "行政院｜教育平權方案",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/39863a8a-a8a6-4e3d-bd1c-b6c587cb3f9e",
+        "date": "2023/06/29（核定）；2024/02（施行）",
+        "proof": "教育補助三項措施在就職前已啟動。"
+      },
+      {
+        "name": "教育部圓夢助學網｜拉近方案",
+        "url": "https://www.edu.tw/helpdreams/cp.aspx?n=12DCCAD47B49E27F&s=E5B60D75EBD02E77",
+        "date": "政策頁；載2026/05/27",
+        "proof": "確認2024/02施行與2026延續措施。"
+      },
+      {
+        "name": "教育部｜就學支持措施",
+        "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=CB46704778ED938C",
+        "date": "2026（政策說明）",
+        "proof": "確認年度減免上限。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023年核定、2024年2月施行；賴清德當時為副總統，非本任首次上路。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "每年最高35,000元，前任已施行",
+      "documented": "2024/02 起符合資格者每學期最高減免17,500元；2026/05 宣布持續補助。",
+      "remaining_or_unknown": "3.5萬元是年度上限，不等於每名學生均取得全額；實際核撥及任內新增受益人數待查。",
+      "term": "2023年核定、2024年2月施行；賴清德當時為副總統，非本任首次上路。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 5,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "就任前上路"
+  },
+  {
+    "id": "public-aid",
+    "cat": "青年教育",
+    "title": "公立大專弱勢助學最高2萬元",
+    "goal": "公立大專經濟弱勢學生每年最高增加2萬元助學支持。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2024/02 起教育平權方案對符合條件的公私立大專弱勢生加碼1.5萬至2萬元。",
+    "date": "2024/02",
+    "check": "須依所得及資格審核；任內新增受益人數、實際核撥與退學率等尚待核。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "行政院｜教育平權方案",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/39863a8a-a8a6-4e3d-bd1c-b6c587cb3f9e",
+        "date": "2023/06/29（核定）；2024/02（施行）",
+        "proof": "教育補助三項措施在就職前已啟動。"
+      },
+      {
+        "name": "公視｜學雜費補助配套",
+        "url": "https://news.pts.org.tw/article/643820",
+        "date": "2023/06/29",
+        "proof": "說明弱勢助學分級及預定上路日期。"
+      },
+      {
+        "name": "教育部｜就學支持措施",
+        "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=CB46704778ED938C",
+        "date": "2026（政策說明）",
+        "proof": "確認弱勢加碼措施持續。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023/06/29 核定，2024/02 上路，均早於本任；本任延續。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "1.5萬至2萬元，前任已上路",
+      "documented": "2024/02 起教育平權方案對符合條件的公私立大專弱勢生加碼1.5萬至2萬元。",
+      "remaining_or_unknown": "須依所得及資格審核；任內新增受益人數、實際核撥與退學率等尚待核。",
+      "term": "2023/06/29 核定，2024/02 上路，均早於本任；本任延續。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 5,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "就任前上路"
+  },
+  {
+    "id": "youth-overseas",
+    "cat": "青年教育",
+    "title": "青年百億海外圓夢基金",
+    "goal": "設立百億元規模海外學習支持計畫。",
+    "deadline": "未明訂日期",
+    "status": "執行中",
+    "latest": "青年署公布2025年首年支持1,463人赴海外；2026年預計支持逾3,000人。",
+    "date": "2026/05（公告）；2025（成果）",
+    "check": "百億元的完整預算、決算及基金法律形式尚待查證；3,000人是預計支持量，不是已出國人數。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "青年署｜海外圓夢計畫成果與規劃",
+        "url": "https://www.yda.gov.tw/docDetail.aspx?docid=59498&pid=53&uid=30329",
+        "date": "2026/05",
+        "proof": "2025實際支持1,463人；2026預計逾3,000人。"
+      },
+      {
+        "name": "青年署｜青年百億海外圓夢計畫",
+        "url": "https://www.yda.gov.tw/docDetail.aspx?docid=59426&pid=71&uid=106",
+        "date": "2026（第5會期報告）",
+        "proof": "確認2025年起推動及2026年弱勢方案。"
+      },
+      {
+        "name": "青年署｜年度成果展",
+        "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69757&pid=53&uid=30320",
+        "date": "2026/10/30",
+        "proof": "證明方案持續推動。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2025年本任啟動；2026年擴充弱勢青年方案。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "2025年支持1,463名青年",
+      "documented": "青年署公布2025年首年支持1,463人赴海外；2026年預計支持逾3,000人。",
+      "remaining_or_unknown": "百億元的完整預算、決算及基金法律形式尚待查證；3,000人是預計支持量，不是已出國人數。",
+      "term": "2025年本任啟動；2026年擴充弱勢青年方案。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 5,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "本任行動"
+  },
+  {
+    "id": "culture-credit",
+    "cat": "文化發展",
+    "title": "青年文化幣",
+    "goal": "延續16–22歲青年文化幣政策。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2024年16–22歲每人1,200點；2025試辦13–15歲600點；2026年13–22歲皆可領1,200點。",
+    "date": "2026/01/22",
+    "check": "實際領取與使用率、藝文消費及產業長期成效另查；不能將既有16–22歲全部算本任新增。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "文化部｜文化幣政策沿革",
+        "url": "https://twcp.moc.gov.tw/prec-u/article/content/7f8daaedf96946258a4c4be1033dd812",
+        "date": "官方政策頁",
+        "proof": "確認2023、2024與2025的範圍。"
+      },
+      {
+        "name": "文化部｜2026文化幣",
+        "url": "https://twcp.moc.gov.tw/prec-u/news/content/829b07d122974b749a35fc604ef9a83d",
+        "date": "2026/01/22",
+        "proof": "確認13–22歲皆可領1,200點。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023先發18–21歲，2024就職前已擴至16–22歲；任內新增13–15歲試辦並於2026常態化。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "任內擴增13–15歲適用",
+      "documented": "2024年16–22歲每人1,200點；2025試辦13–15歲600點；2026年13–22歲皆可領1,200點。",
+      "remaining_or_unknown": "實際領取與使用率、藝文消費及產業長期成效另查；不能將既有16–22歲全部算本任新增。",
+      "term": "2023先發18–21歲，2024就職前已擴至16–22歲；任內新增13–15歲試辦並於2026常態化。",
+      "source_indices": [
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 8,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "文化與藝文發展",
+    "attribution_filter": "跨任期"
+  },
+  {
+    "id": "carbon-fee",
+    "cat": "能源環境",
+    "title": "碳定價與碳費",
+    "goal": "透過碳定價推動減碳及產業轉型。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2025年開始計費；2026年首期461廠（240企業）完成繳費，合計49.7億元。",
+    "date": "2026/06/01（首期截止）",
+    "check": "收費不等於減排達標；實際減排量、資金用途、政策成本須另查。",
+    "sources": [
+      {
+        "name": "中央社｜競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政策方向與承諾摘要；非逐字原文。"
+      },
+      {
+        "name": "環境部｜氣候法沿革",
+        "url": "https://oaout.moenv.gov.tw/Law/LawContentSource.aspx?id=GL005511",
+        "date": "2023/02/15",
+        "proof": "確認就任前修法。"
+      },
+      {
+        "name": "氣候變遷署｜碳費專區",
+        "url": "https://www.cca.gov.tw/affairs/carbon-fee-fund/2301.html",
+        "date": "政策時程",
+        "proof": "確認子法、費率及徵收期程。"
+      },
+      {
+        "name": "行政院永續會｜首期碳費",
+        "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/c59f68a0-078a-45f1-a4ae-1334ec3eb21c",
+        "date": "2026/06（首期結果）",
+        "proof": "461廠全數繳費，金額49.7億元。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023年氣候法修正公布；本任2024/08訂子法、2025費率生效、2026首次收費。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "任內首次徵收49.7億元",
+      "documented": "2025年開始計費；2026年首期461廠（240企業）完成繳費，合計49.7億元。",
+      "remaining_or_unknown": "收費不等於減排達標；實際減排量、資金用途、政策成本須另查。",
+      "term": "2023年氣候法修正公布；本任2024/08訂子法、2025費率生效、2026首次收費。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 9,
+    "commitment_source_type": "競選政見摘要；公報主題對照，非逐字引文",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "淨零與能源轉型",
+    "attribution_filter": "跨任期"
+  },
+  {
+    "id": "minimum-wage",
+    "cat": "勞動權益",
+    "title": "最低工資法與持續調薪",
+    "goal": "完成最低工資法立法並持續調整最低工資。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2023/12/12三讀；2026/01/01月薪29,500元、時薪196元。2026/09審議會決議2027年調至30,900元、205元，非目前薪資。",
+    "date": "2026/09/29（審議）",
+    "check": "未承諾明確最終薪資數字；未來調薪須區別審議、核定與施行。名目薪資不等於實質購買力。",
+    "sources": [
+      {
+        "name": "中央社｜競選國政願景發表會",
+        "url": "https://www.cna.com.tw/news/aipl/202309120103.aspx",
+        "date": "2023/09/12",
+        "proof": "證明立法及持續調薪承諾；非逐字原文。"
+      },
+      {
+        "name": "勞動部｜最低工資法三讀",
+        "url": "https://www.mol.gov.tw/1607/1632/1640/65500/",
+        "date": "2023/12/12",
+        "proof": "確認立法日期。"
+      },
+      {
+        "name": "勞動部｜2026最低工資審議",
+        "url": "https://www.mol.gov.tw/1607/1632/1640/84947/",
+        "date": "2025（審議）",
+        "proof": "2026月薪29,500元、時薪196元。"
+      },
+      {
+        "name": "勞動部｜2027最低工資審議",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/99195/",
+        "date": "2026/09/29",
+        "proof": "2027調薪決議，尚未到施行日。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "最低工資法在就任前完成三讀；本任持續調薪。",
+      "verification": "V4.0 新增查核；依列明來源與日期"
+    },
+    "quick_summary": {
+      "headline": "2026月薪29,500元；立法在就職前",
+      "documented": "2023/12/12三讀；2026/01/01月薪29,500元、時薪196元。2026/09審議會決議2027年調至30,900元、205元，非目前薪資。",
+      "remaining_or_unknown": "未承諾明確最終薪資數字；未來調薪須區別審議、核定與施行。名目薪資不等於實質購買力。",
+      "term": "最低工資法在就任前完成三讀；本任持續調薪。",
+      "source_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 11,
+    "commitment_source_type": "競選國政願景發表會報導；公報主題對照",
+    "review_version": "4.0",
+    "milestones": [],
+    "bulletin_topic_label": "勞動與職場",
+    "attribution_filter": "跨任期"
   }
 ]

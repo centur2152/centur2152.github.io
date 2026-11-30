@@ -1,0 +1,263 @@
+{
+  "source": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+    "page": 1,
+    "candidate_group": 2,
+    "label": "第16任總統副總統選舉公報"
+  },
+  "topics": [
+    {
+      "id": 1,
+      "label": "民主與兩岸現狀",
+      "policy_ids": [],
+      "research_questions": [
+        {
+          "title": "兩岸政策與交流",
+          "check": "查公開政策、交流制度與實際紀錄"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "和平與安全四支柱",
+      "policy_ids": [],
+      "research_questions": [
+        {
+          "title": "國防嚇阻與防衛能力",
+          "check": "預算、交付及可公開的能力指標"
+        },
+        {
+          "title": "經濟韌性與供應鏈",
+          "check": "產業集中度、具體措施及執行"
+        },
+        {
+          "title": "國際民主夥伴關係",
+          "check": "協議與合作紀錄"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "政府透明與公民參與",
+      "policy_ids": [],
+      "research_questions": [
+        {
+          "title": "政府資訊公開",
+          "check": "公開資料、制度與審查紀錄"
+        },
+        {
+          "title": "跨領域人才任用",
+          "check": "任命紀錄及可查核的承諾原文"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "地方發展與交通",
+      "policy_ids": [],
+      "research_questions": [
+        {
+          "title": "區域治理平台",
+          "check": "各區平台成立及運作紀錄"
+        },
+        {
+          "title": "人本交通與行人安全",
+          "check": "交通死亡與重傷數、比較基期"
+        },
+        {
+          "title": "地方創生",
+          "check": "計畫核定、預算與就業"
+        },
+        {
+          "title": "農民所得及農村發展",
+          "check": "同口徑所得與福利"
+        },
+        {
+          "title": "國際觀光",
+          "check": "旅客、收入與統計基期"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "青年與教育（0–22歲）",
+      "policy_ids": [
+        "childcare",
+        "highschool",
+        "private-tuition",
+        "public-aid",
+        "youth-overseas"
+      ],
+      "research_questions": [
+        {
+          "title": "彈性育嬰假",
+          "check": "修法、施行及申請人數"
+        },
+        {
+          "title": "特殊教育品質",
+          "check": "資源、人力、覆蓋率"
+        },
+        {
+          "title": "技職教育投資",
+          "check": "預決算與受惠人數"
+        },
+        {
+          "title": "高等教育品質與國際化",
+          "check": "具體計畫、預算與成果"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "健康、長照與運動",
+      "policy_ids": [
+        "sports",
+        "nurse",
+        "cancer-fund",
+        "cancer-mortality",
+        "ltc"
+      ],
+      "research_questions": [
+        {
+          "title": "住宿式照護補助",
+          "check": "每月1.5萬元目標與補助條件"
+        },
+        {
+          "title": "巴氏量表制度",
+          "check": "新舊認定及施行日期"
+        },
+        {
+          "title": "運動預算200億元",
+          "check": "預算與決算、年度及口徑"
+        },
+        {
+          "title": "兒少醫療及照護",
+          "check": "服務量能及實際受益"
+        },
+        {
+          "title": "家庭照顧者喘息服務",
+          "check": "服務量與可及性"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "經濟創新與產業",
+      "policy_ids": [
+        "industry",
+        "cptpp"
+      ],
+      "research_questions": [
+        {
+          "title": "AI與數位轉型",
+          "check": "投資、採用與實際成果"
+        },
+        {
+          "title": "中小微企業支持",
+          "check": "具體措施及受惠家數"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "文化與藝文發展",
+      "policy_ids": [
+        "culture-credit"
+      ],
+      "research_questions": [
+        {
+          "title": "文化預算與文資保存",
+          "check": "預決算及修復個案"
+        },
+        {
+          "title": "國家語言研究發展中心",
+          "check": "法源、成立與運作"
+        },
+        {
+          "title": "博物館政策白皮書",
+          "check": "發布與實施"
+        },
+        {
+          "title": "台流經濟",
+          "check": "十年投資目標、實際投資"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "淨零與能源轉型",
+      "policy_ids": [
+        "carbon-fee"
+      ],
+      "research_questions": [
+        {
+          "title": "穩定供電",
+          "check": "停電頻率及供電可靠度"
+        },
+        {
+          "title": "多元綠能",
+          "check": "實際發電、容量與任期歸屬"
+        },
+        {
+          "title": "儲能與智慧電網",
+          "check": "新設、開工及完工"
+        },
+        {
+          "title": "公正轉型",
+          "check": "補助措施與實際受益"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "label": "居住、社福與治安",
+      "policy_ids": [
+        "housing",
+        "leasing",
+        "rent",
+        "tax",
+        "mental",
+        "fraud"
+      ],
+      "research_questions": [
+        {
+          "title": "青年安心成家貸款",
+          "check": "新舊制度、額度及實際受益"
+        },
+        {
+          "title": "老舊公寓增設電梯",
+          "check": "任內核定及完工"
+        },
+        {
+          "title": "中低收入戶認定",
+          "check": "制度修正及新增家戶"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "勞動與職場",
+      "policy_ids": [
+        "minimum-wage"
+      ],
+      "research_questions": [
+        {
+          "title": "勞保永續",
+          "check": "基金財務、改革方案與時程"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "label": "多元與平等",
+      "policy_ids": [],
+      "research_questions": [
+        {
+          "title": "多元族群及平權政策",
+          "check": "逐字核對公報細項後建立指標"
+        }
+      ]
+    }
+  ],
+  "note": "領域名稱是本站簡稱；研究問題不是已逐字確認的獨立政見。"
+}
