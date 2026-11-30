@@ -435,6 +435,19 @@
         "source": "https://www.mol.gov.tw/1607/28162/28166/28284/28294/84873/post",
         "reviewed_on": "2026-11-30",
         "note": "本輪核對官方頁面／搜尋摘錄之具體事項，不代表整筆承諾與所有成果已完成。"
+      },
+      "completion_audit": {
+        "status": "confirmed_scoped_completion",
+        "scope": "原承諾指定的彈性制度已施行",
+        "result": "2026/01/01起可按日申請，累計30日為限。",
+        "limitation": "使用人次、雇主遵循另追蹤；不是額外增加30日。",
+        "source": {
+          "name": "勞動部｜育嬰留停申請規則",
+          "url": "https://www.mol.gov.tw/1607/28690/2282/2284/2320/7371/",
+          "date": "2026/04/14更新"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
       }
     },
     {
@@ -563,7 +576,24 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8067
+      "public_count_key": 8067,
+      "component_review": [
+        {
+          "target": "個資保護",
+          "record": "個資法修正三讀",
+          "limitation": "獨立監督機關是否成立待核"
+        },
+        {
+          "target": "資安與資料信任",
+          "record": "尚缺對應完整成果",
+          "limitation": "不得以個資法代替"
+        },
+        {
+          "target": "國際數位民主合作",
+          "record": "尚缺直接成果",
+          "limitation": "待核"
+        }
+      ]
     },
     {
       "readr_id": 8068,
@@ -1052,7 +1082,19 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8046
+      "public_count_key": 8046,
+      "component_review": [
+        {
+          "target": "多元免評估條件",
+          "record": "2025/08起80歲以上免評等新制",
+          "limitation": "其他類別逐一查"
+        },
+        {
+          "target": "照顧服務需求",
+          "record": "8月底約3,215人依新制申請",
+          "limitation": "不等於已核准或照顧需求均滿足"
+        }
+      ]
     },
     {
       "readr_id": 7864,
@@ -2195,7 +2237,24 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7926
+      "public_count_key": 7926,
+      "component_review": [
+        {
+          "target": "全國組織架構與治理平台",
+          "record": "2025深化計畫13地方政府",
+          "limitation": "全國架構及平台待核"
+        },
+        {
+          "target": "法規沙盒",
+          "record": "缺專屬證據",
+          "limitation": "待核"
+        },
+        {
+          "target": "參與式預算",
+          "record": "缺對應實績",
+          "limitation": "不得以活動人次替代"
+        }
+      ]
     },
     {
       "readr_id": 7927,
@@ -2281,7 +2340,20 @@
           "record": "成效待核",
           "limitation": "制度不等於成果"
         }
-      ]
+      ],
+      "completion_audit": {
+        "status": "confirmed_scoped_completion",
+        "scope": "原承諾的稅制措施已施行",
+        "result": "2024/07/01全國歸戶及差別稅率上路；2026年期出租房屋稅籍40.9萬件，較2025年期34.9萬件增加6萬件。",
+        "limitation": "前任立法、本任施行。稅籍分類有變動，非新增租屋戶數、非空屋釋出因果估計。",
+        "source": {
+          "name": "財政部｜115年期房屋稅開徵統計",
+          "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=0a4eda97480144648fa6f9a884437348",
+          "date": "2026/07（官方頁面）"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
+      }
     },
     {
       "readr_id": 7930,
@@ -3060,7 +3132,7 @@
         "review_date": "2026/11/30",
         "evidence_origin": "既有證據整合／未重新核驗"
       },
-      "public_display_group": "done",
+      "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
       "public_count_key": 7976,
       "milestone_review": {
@@ -3069,6 +3141,19 @@
         "source": "https://twcp.moc.gov.tw/prec-u/news/content/829b07d122974b749a35fc604ef9a83d",
         "reviewed_on": "2026-11-30",
         "note": "本輪核對官方頁面／搜尋摘錄之具體事項，不代表整筆承諾與所有成果已完成。"
+      },
+      "completion_audit": {
+        "status": "ongoing",
+        "scope": "持續性承諾正在履行",
+        "result": "2026年13–22歲每人1,200點，領用至12/31。",
+        "limitation": "原16–22歲方案於前任即實施；本任擴大。持續性承諾不能提前宣告整任完成。",
+        "source": {
+          "name": "文化部｜文化幣領用資格",
+          "url": "https://twcp.moc.gov.tw/prec-u/qa/qualifications",
+          "date": "2026年度"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
       }
     },
     {
@@ -7423,7 +7508,24 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7891
+      "public_count_key": 7891,
+      "component_review": [
+        {
+          "target": "寒暑假服務",
+          "record": "既有延長照顧補助制度",
+          "limitation": "寒暑假涵蓋量待核"
+        },
+        {
+          "target": "平日延長托育",
+          "record": "有相關補助要點",
+          "limitation": "使用時數及園所待核"
+        },
+        {
+          "target": "定點臨托",
+          "record": "114學年度60處試辦",
+          "limitation": "非全面落實"
+        }
+      ]
     },
     {
       "readr_id": 7892,
@@ -7778,7 +7880,19 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7904
+      "public_count_key": 7904,
+      "component_review": [
+        {
+          "target": "青年諮商",
+          "record": "2024/08擴至15–45歲，2025/10底逾8萬人使用",
+          "limitation": "原青年方案前任已啟動"
+        },
+        {
+          "target": "高風險醫療轉介",
+          "record": "缺轉介及完成紀錄",
+          "limitation": "待核"
+        }
+      ]
     },
     {
       "readr_id": 7913,
@@ -8333,6 +8447,19 @@
         "source": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002301&kw=%E8%BC%94%E5%B0%8E",
         "reviewed_on": "2026-11-30",
         "note": "本輪核對官方頁面／搜尋摘錄之具體事項，不代表整筆承諾與所有成果已完成。"
+      },
+      "completion_audit": {
+        "status": "confirmed_scoped_completion",
+        "scope": "原文研擬假別已有具體制度",
+        "result": "2024/08/16教育部發布高中身心調適假注意事項，每學期最多3日。",
+        "limitation": "確認研擬假別已落地於高中；非所有年齡層或心理健康成效已達標。",
+        "source": {
+          "name": "教育部｜高中學生身心調適假注意事項",
+          "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002301",
+          "date": "2024/08/16"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
       }
     },
     {
@@ -8430,6 +8557,19 @@
         "ratio": 100.0,
         "note": "制度上限，非個人實領",
         "source_status": "本輪重新核對官方頁面"
+      },
+      "completion_audit": {
+        "status": "confirmed_scoped_completion",
+        "scope": "原承諾的補助上限已達標",
+        "result": "2026/09/14受理，追溯1/1；每月最高1.5萬、全年18萬。",
+        "limitation": "制度上限已達標，不等於人人實領18萬。",
+        "source": {
+          "name": "衛福部長照專區｜住宿補助",
+          "url": "https://1966.gov.tw/LTC/cp-6440-87969-207.html",
+          "date": "2026/09/15更新"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
       }
     },
     {
@@ -9364,7 +9504,19 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 7977
+      "public_count_key": 7977,
+      "component_review": [
+        {
+          "target": "博物館白皮書",
+          "record": "2025/07/25核定公布",
+          "limitation": "已確認此子項"
+        },
+        {
+          "target": "博物館法修正",
+          "record": "既有紀錄尚未確認完成",
+          "limitation": "不可用白皮書替代"
+        }
+      ]
     },
     {
       "readr_id": 7986,
@@ -10280,7 +10432,7 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8058
+      "public_count_key": 8154
     },
     {
       "readr_id": 8060,
@@ -12472,7 +12624,19 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8177
+      "public_count_key": 8177,
+      "component_review": [
+        {
+          "target": "學生輔導法修法",
+          "record": "2024/11/29三讀、12/18公布",
+          "limitation": "部分條文2027/01/01施行"
+        },
+        {
+          "target": "三級輔導",
+          "record": "已有分工合作辦法",
+          "limitation": "各校實際人力及服務待核"
+        }
+      ]
     },
     {
       "readr_id": 8194,
@@ -13003,6 +13167,19 @@
         "source": "https://ppg.ly.gov.tw/ppg/bills/latest-pass-third-readings/1150701509/process",
         "reviewed_on": "2026-11-30",
         "note": "本輪核對官方頁面／搜尋摘錄之具體事項，不代表整筆承諾與所有成果已完成。"
+      },
+      "completion_audit": {
+        "status": "confirmed_scoped_completion",
+        "scope": "原承諾指定的入法已完成",
+        "result": "2026/05/15公布醫療法第12條及第102-1條，納入三班護病比法源。",
+        "limitation": "立法完成不等於標準已全面施行或所有醫院已達標；施行日期及落實程度另核。",
+        "source": {
+          "name": "全國法規資料庫｜醫療法修正公布",
+          "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=197965",
+          "date": "2026/05/15"
+        },
+        "reviewed_on": "2026-11-30",
+        "method": "原文與官方資料核對，非全面成果歸因"
       }
     },
     {
@@ -14003,7 +14180,24 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 8180
+      "public_count_key": 8180,
+      "component_review": [
+        {
+          "target": "電梯及升降機",
+          "record": "老宅延壽方案納入補助",
+          "limitation": "實際完工待核"
+        },
+        {
+          "target": "修繕住宅貸款",
+          "record": "尚缺對應新制及案件",
+          "limitation": "待核"
+        },
+        {
+          "target": "利息補貼",
+          "record": "尚缺同口徑資料",
+          "limitation": "待核"
+        }
+      ]
     },
     {
       "readr_id": 8179,
@@ -14124,7 +14318,19 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10503
+      "public_count_key": 10503,
+      "component_review": [
+        {
+          "target": "貧窮人口調查機制",
+          "record": "缺明確新機制證據",
+          "limitation": "待核"
+        },
+        {
+          "target": "中低收入認定標準",
+          "record": "已有相關研議",
+          "limitation": "調整後資格及受益待核"
+        }
+      ]
     },
     {
       "readr_id": 8190,
@@ -14245,7 +14451,19 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10514
+      "public_count_key": 10514,
+      "component_review": [
+        {
+          "target": "縣市公私資源整合",
+          "record": "已有急難救助背景制度",
+          "limitation": "22縣市對應機制待核"
+        },
+        {
+          "target": "實物主、現金輔",
+          "record": "尚缺專屬服務體制",
+          "limitation": "不可用一般現金救助替代"
+        }
+      ]
     },
     {
       "readr_id": 10519,
@@ -14310,7 +14528,19 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10519
+      "public_count_key": 10519,
+      "component_review": [
+        {
+          "target": "財產／人口／收入／工作能力",
+          "record": "已有研議",
+          "limitation": "法規修正及實施待核"
+        },
+        {
+          "target": "虛擬收入",
+          "record": "已有檢討討論",
+          "limitation": "新設算標準待核"
+        }
+      ]
     },
     {
       "readr_id": 10536,
@@ -14366,7 +14596,7 @@
       },
       "public_display_group": "unknown",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10536
+      "public_count_key": 8195
     },
     {
       "readr_id": 10541,
@@ -14424,7 +14654,29 @@
       },
       "public_display_group": "doing",
       "public_display_note": "V6.3 依既有證據重新分區，非本輪新查證。",
-      "public_count_key": 10541
+      "public_count_key": 10541,
+      "component_review": [
+        {
+          "target": "定期會面",
+          "record": "曾有社福團體活動",
+          "limitation": "頻率及正式會議待核"
+        },
+        {
+          "target": "溝通平台",
+          "record": "尚缺專屬平台紀錄",
+          "limitation": "待核"
+        },
+        {
+          "target": "社救調整",
+          "record": "有修法研議",
+          "limitation": "未認定完成"
+        },
+        {
+          "target": "社安網2.0常軌化",
+          "record": "2026–2030計畫已核定",
+          "limitation": "執行及長期制度待核"
+        }
+      ]
     },
     {
       "readr_id": 10526,
@@ -14727,7 +14979,8 @@
         8105
       ],
       "reason": "原文完全相同",
-      "disposition": "首頁合併完全相同文字，研究頁保留兩ID"
+      "disposition": "首頁合併，原始ID保留；原文完全一致，同一職訓補助。",
+      "review_type": "同文"
     },
     {
       "ids": [
@@ -14735,7 +14988,8 @@
         8058
       ],
       "reason": "淨零創新科技平台",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "首頁合併，原始ID保留；均為建立淨零創新科技平台；數位與能源兩分類都可查到。保留兩筆脈絡。",
+      "review_type": "同一核心行動"
     },
     {
       "ids": [
@@ -14743,7 +14997,8 @@
         10536
       ],
       "reason": "低中收入戶畢業班轉銜",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "首頁合併，原始ID保留；同樣是低／中低收入戶高中職、大專畢業班的生涯轉銜與就學就業輔導。",
+      "review_type": "同一核心行動"
     },
     {
       "ids": [
@@ -14751,7 +15006,8 @@
         8192
       ],
       "reason": "社區心理衛生服務與量化中心目標",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；後者新增2028年100處中心量化目標，保留。",
+      "review_type": "包含關係"
     },
     {
       "ids": [
@@ -14759,7 +15015,8 @@
         8180
       ],
       "reason": "老舊公寓無障礙設備與修繕",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；後者另有修繕住宅貸款及利息補貼，保留。",
+      "review_type": "包含關係"
     },
     {
       "ids": [
@@ -14767,7 +15024,8 @@
         8176
       ],
       "reason": "青年心理支持與向下延伸的不同範圍",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；青年諮商及高風險轉介，與向下至小學的擴大年齡承諾不同。",
+      "review_type": "不同範圍"
     },
     {
       "ids": [
@@ -14775,7 +15033,8 @@
         10541
       ],
       "reason": "社福團體定期會面與溝通平台",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；後者除定期會面，另有平台、社救及社安網常軌化。",
+      "review_type": "包含關係"
     },
     {
       "ids": [
@@ -14784,7 +15043,8 @@
         10503
       ],
       "reason": "社會救助認定標準",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；共同認定標準；10519另有虛擬收入、10503另有貧窮調查機制。",
+      "review_type": "部分重疊"
     },
     {
       "ids": [
@@ -14792,7 +15052,8 @@
         10514
       ],
       "reason": "近貧家庭急迫生活支持",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；後者明訂縣市整合及實物為主、現金為輔。",
+      "review_type": "包含關係"
     },
     {
       "ids": [
@@ -14801,51 +15062,52 @@
         8096
       ],
       "reason": "兒少休閒運動場所（部分重疊）",
-      "disposition": "待語意複核；不自動合併，可能有不同範圍或量化門檻"
+      "disposition": "保留個別計數；安全更新、運動遊樂及企業附設園所等不同要求，保留。",
+      "review_type": "部分重疊"
     }
   ],
   "public_display": {
-    "version": "6.4",
+    "version": "6.5",
     "groups": [
       {
         "id": "done",
-        "label": "明確事項已確認",
-        "description": "立法、施行、制度金額或持續執行的明確紀錄；完整承諾及成效另核。",
-        "count": 6,
-        "percentage": 2.6548672566371683
+        "label": "已確認兌現",
+        "description": "原文指定的立法、制度或措施已完成；不延伸宣稱最終社會成效。",
+        "count": 5,
+        "percentage": 2.232142857142857
       },
       {
         "id": "doing",
         "label": "執行中／部分落實",
         "description": "已有直接相關措施、試辦、立法研議或執行紀錄；完整目標待核。",
-        "count": 100,
-        "percentage": 44.24778761061947
+        "count": 101,
+        "percentage": 45.089285714285715
       },
       {
         "id": "gap",
         "label": "尚未達原目標",
         "description": "已取得對應數據或制度狀態，顯示當期仍有差距；不等於逾期。",
         "count": 6,
-        "percentage": 2.6548672566371683
+        "percentage": 2.6785714285714284
       },
       {
         "id": "prior",
         "label": "就任前已落實",
         "description": "主要事項於2024/05/20前已實施或實現；不計為本任新增。",
         "count": 4,
-        "percentage": 1.7699115044247788
+        "percentage": 1.7857142857142856
       },
       {
         "id": "unknown",
         "label": "尚無充分直接證據",
         "description": "已有背景或間接資料，但不能確認原承諾的執行程度。",
-        "count": 110,
-        "percentage": 48.67256637168141
+        "count": 108,
+        "percentage": 48.214285714285715
       }
     ],
     "no_action_confirmed": null,
-    "note": "首頁226筆不重複文字紀錄，原始227筆皆保留；9組語意相似待核。分類占比不是總體履約評分。",
-    "display_denominator": 226,
+    "note": "227筆原始紀錄，合併1組同文及2組同一核心行動；224筆初步去重檢核紀錄，並非完整獨立承諾母體。",
+    "display_denominator": 224,
     "exact_duplicate_aliases": {
       "8105": 7917
     },
@@ -14917,6 +15179,16 @@
         "source_status": "沿用既有證據；本輪僅補助上限重新核對"
       }
     ],
-    "component_review_count": 9
+    "component_review_count": 21,
+    "semantic_duplicate_aliases": {
+      "8058": 8154,
+      "10536": 8195
+    },
+    "confirmed_scoped_completion": {
+      "count": 5,
+      "denominator": 224,
+      "percentage": 2.232142857142857,
+      "note": "截至本輪核對，原文指定事項已完成的保守確認占比；不是所有政見最終完整履約率。"
+    }
   }
 }
