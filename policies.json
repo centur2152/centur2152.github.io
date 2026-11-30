@@ -33,6 +33,15 @@
     "term_attribution": {
       "note": "本任成立：2025/09/09正式揭牌。前期籌備及立法沿革尚未逐一核驗。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已成立運動部",
+      "documented": "2025/09/09 正式揭牌。",
+      "remaining_or_unknown": "全民運動及選手待遇等成效尚待查核。",
+      "term": "本任成立；前期籌備沿革待查。",
+      "source_indices": [
+        2
+      ]
     }
   },
   {
@@ -169,6 +178,17 @@
         12,
         13
       ]
+    },
+    "quick_summary": {
+      "headline": "累計興辦 128,914 戶",
+      "documented": "已完工 47,687 戶；本任指示興辦 14,517 戶（不同日期）。",
+      "remaining_or_unknown": "距25萬戶興辦目標尚差121,086戶；任內新案完工總數待查。",
+      "term": "興辦期間淨增28,311戶；完工淨增17,618戶（非精確任期、含前任與地方）。",
+      "source_indices": [
+        5,
+        6,
+        7
+      ]
     }
   },
   {
@@ -252,6 +272,17 @@
         7,
         8
       ]
+    },
+    "quick_summary": {
+      "headline": "有效契約 118,923 戶",
+      "documented": "2025/10/01 啟動第5期包租代管。",
+      "remaining_or_unknown": "距25萬戶目標尚差131,077戶；首次受惠家戶待查。",
+      "term": "兩時點有效契約淨增43,351戶，非任內首次受惠數。",
+      "source_indices": [
+        5,
+        6,
+        7
+      ]
     }
   },
   {
@@ -330,6 +361,17 @@
         6,
         7
       ]
+    },
+    "quick_summary": {
+      "headline": "當期戶數已超過50萬",
+      "documented": "2026/08/14 公告937,336戶；11/24另稱約75萬戶，口徑未確認一致。",
+      "remaining_or_unknown": "2032年是否維持及本任首次受惠戶數仍待確認。",
+      "term": "前任已開辦；不同年度與核定／現領口徑不直接相減。",
+      "source_indices": [
+        3,
+        5,
+        7
+      ]
     }
   },
   {
@@ -367,6 +409,15 @@
     "term_attribution": {
       "note": "跨任期：2023/12三讀、2024/01公布；本任2024/07施行及2025/05首次開徵。前任立法、本任施行；不等於本任新立法。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "新制已施行並開徵",
+      "documented": "2024/07/01 施行；2025/05首次依新制開徵。",
+      "remaining_or_unknown": "房價、空屋與居住負擔成效尚未查核。",
+      "term": "前任三讀與公布；本任施行，不是本任新立法。",
+      "source_indices": [
+        2
+      ]
     }
   },
   {
@@ -428,6 +479,17 @@
     "term_attribution": {
       "note": "本任三讀與公布；正式施行及實際醫院達標另計，不混用。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已三讀、已公布",
+      "documented": "2026/05/08 三讀；05/15公布。",
+      "remaining_or_unknown": "2027/05/20預定分階段實施；醫院實際達標率待查。",
+      "term": "本任完成入法；尚未正式施行。",
+      "source_indices": [
+        3,
+        4,
+        5
+      ]
     }
   },
   {
@@ -458,6 +520,16 @@
     "term_attribution": {
       "note": "2025及2026年專款為本任期間預算；實際申報與核付分開，前期制度沿革待補。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "專款預算100億元",
+      "documented": "2025、2026各50億元；至2026/06申報30.85億元。",
+      "remaining_or_unknown": "獨立基金、實際核付及療效仍待確認；申報非核付。",
+      "term": "兩年專款屬本任預算，前期沿革待補。",
+      "source_indices": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -488,6 +560,16 @@
     "term_attribution": {
       "note": "須取得就任前及本任同口徑死亡率，避免把長期下降趨勢全數歸因本任。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已提出死亡率目標",
+      "documented": "2030年標準化死亡率降低三分之一；本版尚未核驗成果。",
+      "remaining_or_unknown": "缺基準年及同口徑死亡率，無法判斷實際進度。",
+      "term": "本任變化與長期趨勢尚未拆分。",
+      "source_indices": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -518,6 +600,15 @@
     "term_attribution": {
       "note": "長照3.0於本任核定上路；前任長照2.0服務量能與3.0新增受惠須分列。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "長照3.0 已上路",
+      "documented": "2025/12/31核定，2026年正式實施。",
+      "remaining_or_unknown": "服務涵蓋率、人力及住宿量能尚待查核。",
+      "term": "本任核定上路；長照2.0既有與3.0新增量能待分列。",
+      "source_indices": [
+        2
+      ]
     }
   },
   {
@@ -542,6 +633,15 @@
     "term_attribution": {
       "note": "就任前既有中心、本任新設與實際運作處數均待查；不得直接以全國累計作本任新增。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已收錄100處承諾",
+      "documented": "尚無足夠證據核驗建置及運作數。",
+      "remaining_or_unknown": "缺全國運作清冊、最新處數及四年起算點。",
+      "term": "前任既有、本任新設與實際運作數均待查。",
+      "source_indices": [
+        1
+      ]
     }
   },
   {
@@ -578,6 +678,16 @@
     "term_attribution": {
       "note": "部分措施就任前已施行；就任前名額與補貼、任內新增名額及首次受益戶待查。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已有育兒與托育措施",
+      "documented": "部分措施2024年起實施。",
+      "remaining_or_unknown": "新增托育名額、可及性、家庭負擔及首次受益戶待查。",
+      "term": "部分措施就任前已施行；本任新增數尚未確認。",
+      "source_indices": [
+        2,
+        3
+      ]
     }
   },
   {
@@ -614,6 +724,17 @@
     "term_attribution": {
       "note": "本任提出或延續的政策方向，不等於本任新增投資、產值、就業或完工。基準及歸屬待查。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "官方持續推動產業方向",
+      "documented": "2026/10/10國慶談話列入13項核心戰略產業。",
+      "remaining_or_unknown": "實際投資、產值、就業與預算執行成果待查。",
+      "term": "政策方向不等於本任新增投資或產值。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
     }
   },
   {
@@ -644,6 +765,16 @@
     "term_attribution": {
       "note": "跨任期持續爭取，須將原申請、任內談判行動及正式入會分開；本版未完成全量沿革。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "仍在爭取入會",
+      "documented": "2026/11/14報導仍處爭取支持階段。",
+      "remaining_or_unknown": "尚未正式入會；原承諾是爭取，並未保證入會日。",
+      "term": "跨任期延續，原申請與任內談判尚待拆分。",
+      "source_indices": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -668,6 +799,15 @@
     "term_attribution": {
       "note": "須以就任前及任內同口徑案件、財損與人口基準比較；不得將累計查緝量當成本任成效。",
       "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已收錄打詐承諾",
+      "documented": "本版尚未核驗法制、查緝及統計成果。",
+      "remaining_or_unknown": "缺跨年度同口徑案件數、財損及查緝比較。",
+      "term": "任內變化與前任基準尚未確認。",
+      "source_indices": [
+        1
+      ]
     }
   }
 ]
