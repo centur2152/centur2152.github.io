@@ -49,7 +49,8 @@
     "bulletin_topic_label": "健康、長照與運動",
     "attribution_filter": "本任行動",
     "manifesto_scope": "其他競選／政策來源待核",
-    "manifesto_ids": []
+    "manifesto_ids": [],
+    "readr_reference_ids": []
   },
   {
     "id": "housing",
@@ -225,6 +226,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B10-02"
+    ],
+    "readr_reference_ids": [
+      7928
     ]
   },
   {
@@ -339,6 +343,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B10-03"
+    ],
+    "readr_reference_ids": [
+      7928
     ]
   },
   {
@@ -457,6 +464,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B10-04"
+    ],
+    "readr_reference_ids": [
+      7928
     ]
   },
   {
@@ -512,6 +522,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B10-01"
+    ],
+    "readr_reference_ids": [
+      7927
     ]
   },
   {
@@ -591,7 +604,11 @@
     "bulletin_topic_label": "健康、長照與運動",
     "attribution_filter": "本任行動",
     "manifesto_scope": "其他競選／政策來源待核",
-    "manifesto_ids": []
+    "manifesto_ids": [],
+    "readr_reference_ids": [
+      7931,
+      8117
+    ]
   },
   {
     "id": "cancer-fund",
@@ -660,6 +677,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-03"
+    ],
+    "readr_reference_ids": [
+      7935
     ]
   },
   {
@@ -721,6 +741,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-03"
+    ],
+    "readr_reference_ids": [
+      7935
     ]
   },
   {
@@ -769,6 +792,16 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B06-01"
+    ],
+    "readr_reference_ids": [
+      8126,
+      8128,
+      8131,
+      7938,
+      8125,
+      7939,
+      8130,
+      8127
     ]
   },
   {
@@ -822,6 +855,10 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B10-08"
+    ],
+    "readr_reference_ids": [
+      7934,
+      8192
     ]
   },
   {
@@ -877,6 +914,11 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B05-01"
+    ],
+    "readr_reference_ids": [
+      7890,
+      7891,
+      7889
     ]
   },
   {
@@ -934,6 +976,10 @@
     "manifesto_ids": [
       "B02-02",
       "B07-02"
+    ],
+    "readr_reference_ids": [
+      8056,
+      8055
     ]
   },
   {
@@ -983,6 +1029,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B07-03"
+    ],
+    "readr_reference_ids": [
+      8053
     ]
   },
   {
@@ -1038,6 +1087,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B10-10"
+    ],
+    "readr_reference_ids": [
+      8186
     ]
   },
   {
@@ -1101,6 +1153,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B05-03"
+    ],
+    "readr_reference_ids": [
+      7894
     ]
   },
   {
@@ -1164,6 +1219,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B05-04"
+    ],
+    "readr_reference_ids": [
+      7913
     ]
   },
   {
@@ -1227,6 +1285,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B05-04"
+    ],
+    "readr_reference_ids": [
+      7913
     ]
   },
   {
@@ -1290,6 +1351,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B05-06"
+    ],
+    "readr_reference_ids": [
+      8102
     ]
   },
   {
@@ -1346,6 +1410,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B08-03"
+    ],
+    "readr_reference_ids": [
+      7976
     ]
   },
   {
@@ -1409,6 +1476,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B09-04"
+    ],
+    "readr_reference_ids": [
+      8156
     ]
   },
   {
@@ -1472,6 +1542,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B11-01"
+    ],
+    "readr_reference_ids": [
+      7918
     ]
   },
   {
@@ -1529,6 +1602,9 @@
     "manifesto_ids": [
       "B05-02",
       "B11-03"
+    ],
+    "readr_reference_ids": [
+      7893
     ]
   },
   {
@@ -1578,6 +1654,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-01"
+    ],
+    "readr_reference_ids": [
+      8046
     ]
   },
   {
@@ -1641,7 +1720,8 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B11-06"
-    ]
+    ],
+    "readr_reference_ids": []
   },
   {
     "id": "sports-budget",
@@ -1695,7 +1775,8 @@
     "bulletin_topic_label": "健康、長照與運動",
     "attribution_filter": "本任行動",
     "manifesto_scope": "其他競選／政策來源待核",
-    "manifesto_ids": []
+    "manifesto_ids": [],
+    "readr_reference_ids": []
   },
   {
     "id": "residential-care",
@@ -1751,6 +1832,10 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-01"
+    ],
+    "readr_reference_ids": [
+      7939,
+      7940
     ]
   },
   {
@@ -1800,6 +1885,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B08-05"
+    ],
+    "readr_reference_ids": [
+      7977
     ]
   },
   {
@@ -1849,6 +1937,9 @@
     "manifesto_scope": "公報直接對應",
     "manifesto_ids": [
       "B08-04"
+    ],
+    "readr_reference_ids": [
+      7970
     ]
   },
   {
@@ -1905,7 +1996,8 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B04-01"
-    ]
+    ],
+    "readr_reference_ids": []
   },
   {
     "id": "pedestrian-safety",
@@ -1961,6 +2053,11 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B04-02"
+    ],
+    "readr_reference_ids": [
+      7864,
+      7865,
+      7866
     ]
   },
   {
@@ -2044,6 +2141,11 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B09-01"
+    ],
+    "readr_reference_ids": [
+      8082,
+      8153,
+      8144
     ]
   },
   {
@@ -2107,6 +2209,9 @@
     "manifesto_scope": "任內措施／相關法制",
     "manifesto_ids": [
       "B02-01"
+    ],
+    "readr_reference_ids": [
+      9071
     ]
   },
   {
@@ -2191,6 +2296,9 @@
     "manifesto_scope": "任內措施／相關法制",
     "manifesto_ids": [
       "B02-01"
+    ],
+    "readr_reference_ids": [
+      9071
     ]
   },
   {
@@ -2254,6 +2362,10 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B03-01"
+    ],
+    "readr_reference_ids": [
+      8064,
+      8065
     ]
   },
   {
@@ -2301,7 +2413,10 @@
     "bulletin_topic_label": "青年與教育（0–22歲）",
     "attribution_filter": "本任行動",
     "manifesto_scope": "其他競選／政策來源待核",
-    "manifesto_ids": []
+    "manifesto_ids": [],
+    "readr_reference_ids": [
+      7912
+    ]
   },
   {
     "id": "youth-mental-support",
@@ -2357,6 +2472,10 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B10-08"
+    ],
+    "readr_reference_ids": [
+      8176,
+      7904
     ]
   },
   {
@@ -2420,7 +2539,8 @@
     "manifesto_scope": "任內措施／相關法制",
     "manifesto_ids": [
       "B12-03"
-    ]
+    ],
+    "readr_reference_ids": []
   },
   {
     "id": "local-revitalization",
@@ -2474,6 +2594,11 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B04-03"
+    ],
+    "readr_reference_ids": [
+      8077,
+      7925,
+      7920
     ]
   },
   {
@@ -2528,6 +2653,9 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B04-05"
+    ],
+    "readr_reference_ids": [
+      8080
     ]
   },
   {
@@ -2576,7 +2704,8 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-02"
-    ]
+    ],
+    "readr_reference_ids": []
   },
   {
     "id": "chronic-888",
@@ -2624,7 +2753,8 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B06-04"
-    ]
+    ],
+    "readr_reference_ids": []
   },
   {
     "id": "old-home-renovation",
@@ -2678,6 +2808,10 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B10-07"
+    ],
+    "readr_reference_ids": [
+      8132,
+      8180
     ]
   },
   {
@@ -2726,6 +2860,7 @@
     "manifesto_scope": "公報相關細項／其他來源",
     "manifesto_ids": [
       "B11-05"
-    ]
+    ],
+    "readr_reference_ids": []
   }
 ]
