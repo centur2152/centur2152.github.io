@@ -47,7 +47,9 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "健康、長照與運動",
-    "attribution_filter": "本任行動"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "其他競選／政策來源待核",
+    "manifesto_ids": []
   },
   {
     "id": "housing",
@@ -219,7 +221,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B10-02"
+    ]
   },
   {
     "id": "leasing",
@@ -329,7 +335,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B10-03"
+    ]
   },
   {
     "id": "rent",
@@ -443,7 +453,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B10-04"
+    ]
   },
   {
     "id": "tax",
@@ -494,7 +508,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B10-01"
+    ]
   },
   {
     "id": "nurse",
@@ -571,7 +589,9 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "健康、長照與運動",
-    "attribution_filter": "本任行動"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "其他競選／政策來源待核",
+    "manifesto_ids": []
   },
   {
     "id": "cancer-fund",
@@ -636,7 +656,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "健康、長照與運動",
-    "attribution_filter": "本任行動"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-03"
+    ]
   },
   {
     "id": "cancer-mortality",
@@ -644,10 +668,10 @@
     "title": "癌症死亡率降低三分之一",
     "goal": "2030年癌症標準化死亡率降低三分之一。",
     "deadline": "2030 年",
-    "status": "待查證",
-    "latest": "尚未整理可比較的基準年及最新年齡標準化死亡率。",
-    "date": "2026/11/30 查核缺口",
-    "check": "需先確認承諾使用的統計定義與基準年，再與死因統計比較，不可用單一年死亡人數取代。",
+    "status": "執行中",
+    "latest": "2025年起擴大癌症篩檢；全人口標準化死亡率2024年113.3→2025年111.5／十萬人。",
+    "date": "2026/06/22",
+    "check": "全人口數值不能代替特定年齡目標；2030目標基準年、年齡層及同口徑資料尚待確認。",
     "sources": [
       {
         "name": "中央社｜賴清德提成立百億癌症新藥基金",
@@ -660,28 +684,44 @@
         "url": "https://www.president.gov.tw/News/40475",
         "date": "2026/11/07",
         "proof": "重申癌症標準化死亡率降低三分之一。"
+      },
+      {
+        "name": "衛福部｜114年起擴大癌症篩檢",
+        "url": "https://mohw.gov.tw/cp-6644-80948-1.html",
+        "date": "2024年底公告；2025年起",
+        "proof": "擴大肺癌、大腸癌、乳癌及子宮頸癌篩檢與HPV檢測。"
+      },
+      {
+        "name": "衛福部｜114年死因統計",
+        "url": "https://www.mohw.gov.tw/cp-7400-86970-1.html",
+        "date": "2026/06/22",
+        "proof": "2025年全人口癌症標準化死亡率111.5，2024年113.3；2025死亡54,838人。"
       }
     ],
     "metric": null,
     "term_attribution": {
-      "note": "須取得就任前及本任同口徑死亡率，避免把長期下降趨勢全數歸因本任。",
-      "verification": "沿用前版來源；尚未完整查核"
+      "note": "2025擴大篩檢為任內措施，死亡率跨任期趨勢不等於單一政策效果。",
+      "verification": "V5.0新增查核；精確任期歸屬仍待補"
     },
     "quick_summary": {
-      "headline": "已提出死亡率目標",
-      "documented": "2030年標準化死亡率降低三分之一；本版尚未核驗成果。",
-      "remaining_or_unknown": "缺基準年及同口徑死亡率，無法判斷實際進度。",
-      "term": "本任變化與長期趨勢尚未拆分。",
+      "headline": "擴大篩檢；死亡率有新資料",
+      "documented": "全人口標準化死亡率113.3→111.5；2025死亡54,838人。",
+      "remaining_or_unknown": "缺承諾同口徑基期，不能計算三分之一目標進度。",
+      "term": "2025擴大篩檢為任內措施，死亡率跨任期趨勢不等於單一政策效果。",
       "source_indices": [
-        1,
-        2
+        3,
+        4
       ]
     },
     "bulletin_topic": 6,
-    "review_version": "3.3（沿用）",
+    "review_version": "5.0（補查）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "健康、長照與運動",
-    "attribution_filter": "待查"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-03"
+    ]
   },
   {
     "id": "ltc",
@@ -725,7 +765,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "健康、長照與運動",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B06-01"
+    ]
   },
   {
     "id": "mental",
@@ -733,37 +777,52 @@
     "title": "100處社區心理衛生中心",
     "goal": "四年完成建置100處社區心理衛生中心。",
     "deadline": "四年（起算點待核）",
-    "status": "待查證",
-    "latest": "本版未取得全國最新實際運作處數及一致統計。",
-    "date": "2026/11/30 查核缺口",
-    "check": "須確認正式設置與實際服務的定義、四年起算點及各縣市清冊。 本版僅確認承諾彙整，尚無足夠執行成果證據。",
+    "status": "部分達成",
+    "latest": "衛福部2026/10/30版通訊錄列22縣市77處。",
+    "date": "2026/10/30",
+    "check": "名錄處數不等於全部持續運作；11月另有更新版未計數。",
     "sources": [
       {
         "name": "中央社｜賴清德新政府上路：10大政見彙整",
         "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
         "date": "2024/05/20",
         "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "衛福部心理健康司｜全國社區心理衛生中心",
+        "url": "https://topics.mohw.gov.tw/SS/cp-4621-69670-204.html",
+        "date": "2026/10/30版",
+        "proof": "公開通訊錄檔名標示22縣市77處；不是逐一實地確認營運。"
       }
     ],
-    "metric": null,
+    "metric": {
+      "value": 77,
+      "target": 100,
+      "unit": "處",
+      "label": "2026/10/30名錄處數"
+    },
     "term_attribution": {
-      "note": "就任前既有中心、本任新設與實際運作處數均待查；不得直接以全國累計作本任新增。",
-      "verification": "沿用前版來源；尚未完整查核"
+      "note": "本任期間名錄已有77處；就任前數量及任內新增尚待拆分。",
+      "verification": "V5.0新增查核；精確任期歸屬仍待補"
     },
     "quick_summary": {
-      "headline": "已收錄100處承諾",
-      "documented": "尚無足夠證據核驗建置及運作數。",
-      "remaining_or_unknown": "缺全國運作清冊、最新處數及四年起算點。",
-      "term": "前任既有、本任新設與實際運作數均待查。",
+      "headline": "名錄列77處",
+      "documented": "以100處為對照，77%；並非任內新設77處。",
+      "remaining_or_unknown": "仍差23處（以該名錄口徑）；最新清冊及實際服務待核。",
+      "term": "本任期間名錄已有77處；就任前數量及任內新增尚待拆分。",
       "source_indices": [
-        1
+        2
       ]
     },
     "bulletin_topic": 10,
-    "review_version": "3.3（沿用）",
+    "review_version": "5.0（補查）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "待查"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B10-08"
+    ]
   },
   {
     "id": "childcare",
@@ -814,7 +873,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "青年與教育（0–22歲）",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B05-01"
+    ]
   },
   {
     "id": "industry",
@@ -866,7 +929,12 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "就職演說；競選主題對照",
     "bulletin_topic_label": "經濟創新與產業",
-    "attribution_filter": "待查"
+    "attribution_filter": "待查",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B02-02",
+      "B07-02"
+    ]
   },
   {
     "id": "cptpp",
@@ -911,7 +979,11 @@
     "review_version": "3.3（沿用）",
     "commitment_source_type": "就職演說；競選主題對照",
     "bulletin_topic_label": "經濟創新與產業",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B07-03"
+    ]
   },
   {
     "id": "fraud",
@@ -919,37 +991,54 @@
     "title": "打擊詐騙",
     "goal": "持續打擊詐騙、黑金、槍毒。",
     "deadline": "未明訂量化目標",
-    "status": "待查證",
-    "latest": "本版尚未完成跨年度詐騙案數及財損同口徑比較。",
-    "date": "2026/11/30 查核缺口",
-    "check": "案件數可能受通報、定義與統計期間影響；應另查法制、查緝成果及財損。 本版僅確認承諾彙整，尚無足夠執行成果證據。",
+    "status": "執行中",
+    "latest": "內政部報告儀錶板日均受理573→461件、財損約4.01→2.15億元；2025/12修法。",
+    "date": "2026年3月報告",
+    "check": "兩端為儀錶板推出後官方所述，非精確就職日前後；無原始量化終點。",
     "sources": [
       {
         "name": "中央社｜賴清德新政府上路：10大政見彙整",
         "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
         "date": "2024/05/20",
         "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "內政部｜114年打詐成效及115年精進作為",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=337375&sms=9009",
+        "date": "2026年3月",
+        "proof": "儀錶板推出後，官方報告日均受理573→461件、財損約4.01→2.15億元；並述2025年12月修法。"
+      },
+      {
+        "name": "刑事局｜打詐統計及掃蕩黑幫詐團專案",
+        "url": "https://www.cib.npa.gov.tw/ch/app/news/view?id=1885&module=news&serno=730ef989-5f70-4c13-8ede-8492f43b2cd5",
+        "date": "2026年",
+        "proof": "官方報告2025與2024同期相比案件約減21%、財損約減40%；期間須核對。"
       }
     ],
     "metric": null,
     "term_attribution": {
-      "note": "須以就任前及任內同口徑案件、財損與人口基準比較；不得將累計查緝量當成本任成效。",
-      "verification": "沿用前版來源；尚未完整查核"
+      "note": "任內修法及儀錶板資料；前任同口徑資料仍待補。",
+      "verification": "V5.0新增查核；精確任期歸屬仍待補"
     },
     "quick_summary": {
-      "headline": "已收錄打詐承諾",
-      "documented": "本版尚未核驗法制、查緝及統計成果。",
-      "remaining_or_unknown": "缺跨年度同口徑案件數、財損及查緝比較。",
-      "term": "任內變化與前任基準尚未確認。",
+      "headline": "官方報告日均案件與財損下降",
+      "documented": "573→461件；約4.01→2.15億元／日。",
+      "remaining_or_unknown": "跨任期同口徑及追回金額待核；無量化承諾終點。",
+      "term": "任內修法及儀錶板資料；前任同口徑資料仍待補。",
       "source_indices": [
-        1
+        2,
+        3
       ]
     },
     "bulletin_topic": 10,
-    "review_version": "3.3（沿用）",
+    "review_version": "5.0（補查）",
     "commitment_source_type": "既有競選／政策來源；公報主題對照",
     "bulletin_topic_label": "居住、社福與治安",
-    "attribution_filter": "待查"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B10-10"
+    ]
   },
   {
     "id": "highschool",
@@ -1008,7 +1097,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "青年與教育（0–22歲）",
-    "attribution_filter": "就任前上路"
+    "attribution_filter": "就任前上路",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B05-03"
+    ]
   },
   {
     "id": "private-tuition",
@@ -1067,7 +1160,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "青年與教育（0–22歲）",
-    "attribution_filter": "就任前上路"
+    "attribution_filter": "就任前上路",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B05-04"
+    ]
   },
   {
     "id": "public-aid",
@@ -1126,7 +1223,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "青年與教育（0–22歲）",
-    "attribution_filter": "就任前上路"
+    "attribution_filter": "就任前上路",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B05-04"
+    ]
   },
   {
     "id": "youth-overseas",
@@ -1185,7 +1286,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "青年與教育（0–22歲）",
-    "attribution_filter": "本任行動"
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B05-06"
+    ]
   },
   {
     "id": "culture-credit",
@@ -1237,7 +1342,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "文化與藝文發展",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B08-03"
+    ]
   },
   {
     "id": "carbon-fee",
@@ -1296,7 +1405,11 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "淨零與能源轉型",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B09-04"
+    ]
   },
   {
     "id": "minimum-wage",
@@ -1355,6 +1468,1264 @@
     "review_version": "4.0",
     "milestones": [],
     "bulletin_topic_label": "勞動與職場",
-    "attribution_filter": "跨任期"
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B11-01"
+    ]
+  },
+  {
+    "id": "parental-leave",
+    "cat": "家庭社福",
+    "title": "彈性育嬰留停",
+    "goal": "推動彈性育嬰假。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "按日申請新制上路，原育嬰留停期間內最多30日。",
+    "date": "2026/01/01",
+    "check": "實際申請、雇主遵循及受益者資料待查；不是新增30日總假期。",
+    "sources": [
+      {
+        "name": "中央社｜0到22歲投資未來世代政見",
+        "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx",
+        "date": "2023/09/12",
+        "proof": "競選時提出彈性育嬰假。"
+      },
+      {
+        "name": "勞動部｜育嬰留停照顧彈性化問答",
+        "url": "https://www.mol.gov.tw/1607/28162/28166/28284/28294/84873/post",
+        "date": "2026/03/20更新",
+        "proof": "2026/01/01起，子女未滿3歲可按日申請，合計30日為限。"
+      },
+      {
+        "name": "勞動部｜彈性育嬰留停津貼",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/86686/",
+        "date": "2025/11/28",
+        "proof": "原2年期間內30日可按日申請，津貼及續保規則。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "前任既有育嬰留停制度，本任增設按日方式。",
+      "verification": "V5.0初步查核"
+    },
+    "quick_summary": {
+      "headline": "按日申請新制上路，原育嬰留停期間內最多30日。",
+      "documented": "按日申請新制上路，原育嬰留停期間內最多30日。",
+      "remaining_or_unknown": "實際申請、雇主遵循及受益者資料待查；不是新增30日總假期。",
+      "term": "前任既有育嬰留停制度，本任增設按日方式。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 5,
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "review_version": "5.0（新增）",
+    "commitment_source_type": "競選資料摘要；公報主題對照",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B05-02",
+      "B11-03"
+    ]
+  },
+  {
+    "id": "barthel",
+    "cat": "醫療健康",
+    "title": "巴氏量表與看護聘僱",
+    "goal": "改善巴氏量表並建立多元認定方式。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "80歲以上免醫療評估等新制上路；8月底約3,215人依新制申請。",
+    "date": "2025/08",
+    "check": "修法由立法院完成；申請不等於核准、照護可及性或人力改善。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾彙整，非逐字原文。"
+      },
+      {
+        "name": "中央社｜免評巴氏量表上路後申請情形",
+        "url": "https://www.cna.com.tw/news/ahel/202509100273.aspx",
+        "date": "2025/09/10",
+        "proof": "2025年8月新制上路，8月底約3,215人依新制申請；非核准數。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任期間立法與施行，前期多元認定措施須另查。",
+      "verification": "V5.0初步查核"
+    },
+    "quick_summary": {
+      "headline": "80歲以上免醫療評估等新制上路；8月底約3,215人依新制申請。",
+      "documented": "80歲以上免醫療評估等新制上路；8月底約3,215人依新制申請。",
+      "remaining_or_unknown": "修法由立法院完成；申請不等於核准、照護可及性或人力改善。",
+      "term": "本任期間立法與施行，前期多元認定措施須另查。",
+      "source_indices": [
+        1,
+        2
+      ]
+    },
+    "bulletin_topic": 6,
+    "bulletin_topic_label": "健康、長照與運動",
+    "review_version": "5.0（新增）",
+    "commitment_source_type": "競選資料摘要；公報主題對照",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-01"
+    ]
+  },
+  {
+    "id": "labor-insurance",
+    "cat": "勞動權益",
+    "title": "勞保財務與政府支付責任",
+    "goal": "追蹤勞保永續及政府財務責任（公報主題摘要）。",
+    "deadline": "未明訂日期",
+    "status": "執行中",
+    "latest": "2025/12/30修法三讀；2026/03月底基金餘額14,047億元。",
+    "date": "2026年5月",
+    "check": "累計撥補及基金餘額不等於精算永續；需核對生效及長期財務。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報（第1頁第2組）",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "公報主題及政見原件；本版使用摘要，不是逐字全文。"
+      },
+      {
+        "name": "勞動部｜勞工保險條例修正案三讀",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/87321/?cprint=pt",
+        "date": "2025/12/30",
+        "proof": "政府撥補及最後支付責任入法。"
+      },
+      {
+        "name": "勞動部｜就職2周年施政報告",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/90583/",
+        "date": "2026年5月",
+        "proof": "2020年起累計撥補5,170億元；2026/03月底基金餘額14,047億元。"
+      },
+      {
+        "name": "立法院｜115年度勞動部預算案評估",
+        "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56322&pid=259137",
+        "date": "2025年",
+        "proof": "115年度預算案含特別預算撥補1,300億元；114年度預算1,200億元；估計2025/06潛在負債13兆5,632億元。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2020年起撥補；本任修法。2020起累計5,170億元不得全算本任。",
+      "verification": "V5.0初步查核"
+    },
+    "quick_summary": {
+      "headline": "2025/12/30修法三讀；2026/03月底基金餘額14,047億元。",
+      "documented": "2025/12/30修法三讀；2026/03月底基金餘額14,047億元。",
+      "remaining_or_unknown": "累計撥補及基金餘額不等於精算永續；需核對生效及長期財務。",
+      "term": "2020年起撥補；本任修法。2020起累計5,170億元不得全算本任。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 11,
+    "bulletin_topic_label": "勞動與職場",
+    "review_version": "5.0（新增）",
+    "commitment_source_type": "競選資料摘要；公報主題對照",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B11-06"
+    ]
+  },
+  {
+    "id": "sports-budget",
+    "cat": "運動教育",
+    "title": "體育預算突破200億元",
+    "goal": "2023/11/08 競選提出提高體育預算至200億元以上。",
+    "deadline": "未明訂具體日期",
+    "status": "執行中",
+    "latest": "2026年度總預算案：跨部會體育經費248億元；其中運動部主管、一般補助與基金合計214億元。",
+    "date": "2025/08（2026年度預算案）",
+    "check": "248億元是行政院提出的預算案口徑，不能當作法定預算或決算；須補齊同口徑審定數與支出。",
+    "sources": [
+      {
+        "name": "中央社｜2023體育八大政見",
+        "url": "https://www.cna.com.tw/news/aipl/202311080314.aspx",
+        "date": "2023/11/08",
+        "proof": "承諾體育經費超過200億元。"
+      },
+      {
+        "name": "主計總處｜115年度中央政府總預算案",
+        "url": "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=235226",
+        "date": "2025/08",
+        "proof": "整體體育經費案248億元；含其他部會與基金。"
+      },
+      {
+        "name": "行政院｜開創臺灣運動新時代",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/a7197c1e-ffd3-4d37-b519-6d4f143a5023",
+        "date": "2025/09/11",
+        "proof": "政府重申200億元政見與2026年度預算案數。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任提出2026年度預算案；就任前既有體育支出及跨部會經費不得全算本任新增。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "預算案超過200億元",
+      "documented": "2026年度總預算案：跨部會體育經費248億元；其中運動部主管、一般補助與基金合計214億元。",
+      "remaining_or_unknown": "法定預算、決算及任內淨增尚未核對。",
+      "term": "本任提出2026年度預算案；就任前既有體育支出及跨部會經費不得全算本任新增。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 6,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "其他競選／政策來源待核",
+    "manifesto_ids": []
+  },
+  {
+    "id": "residential-care",
+    "cat": "醫療健康",
+    "title": "住宿式長照補助最高18萬元／年",
+    "goal": "2023/09/21 提出將住宿式機構使用者補助上限提高至每月1.5萬元、每年18萬元。",
+    "deadline": "未明訂具體日期",
+    "status": "正式施行",
+    "latest": "2026/09/14 起受理調增補助申請，追溯自2026/01/01適用；符合條件的中重度失能者每月最高1.5萬元。",
+    "date": "2026/09/10",
+    "check": "制度上限已調整；並非所有住民均可領滿。實際核撥戶數、金額及床位量能待查。",
+    "sources": [
+      {
+        "name": "中央社｜2023長照3.0政見",
+        "url": "https://www.cna.com.tw/news/aipl/202309210083.aspx",
+        "date": "2023/09/21",
+        "proof": "每月最高1.5萬元、全年18萬元承諾。"
+      },
+      {
+        "name": "衛福部｜住宿式服務機構補助加碼",
+        "url": "https://www.mohw.gov.tw/cp-7403-87881-1.html",
+        "date": "2026/09/10",
+        "proof": "新制金額、適用條件及受理日期。"
+      },
+      {
+        "name": "中央社｜住宿式補助方案沿革",
+        "url": "https://www.cna.com.tw/news/aipl/202609090282.aspx",
+        "date": "2026/09/09",
+        "proof": "2019年開辦，2023年上限12萬元。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2019年開辦；2023年上限12萬元；本任上限18萬元（每年最高增加6萬元）。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "補助上限已提高",
+      "documented": "2026/09/14 起受理調增補助申請，追溯自2026/01/01適用；符合條件的中重度失能者每月最高1.5萬元。",
+      "remaining_or_unknown": "實際核付人數及金額仍待查。",
+      "term": "2019年開辦；2023年上限12萬元；本任上限18萬元（每年最高增加6萬元）。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 6,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-01"
+    ]
+  },
+  {
+    "id": "museum-whitepaper",
+    "cat": "文化發展",
+    "title": "博物館政策白皮書",
+    "goal": "2023/10/13 文化政見提出研提博物館政策白皮書及修正博物館法；本卡只追蹤白皮書。",
+    "deadline": "未明訂具體日期",
+    "status": "實際達標",
+    "latest": "審計部指出白皮書已於2025/07/25獲行政院核定公布。",
+    "date": "2025/07/25",
+    "check": "僅確認白皮書文件核定公布；修法、館舍服務品質及人才改善另查。",
+    "sources": [
+      {
+        "name": "賴清德競選文化願景發表會影片",
+        "url": "https://www.youtube.com/watch?v=dhNHSSnD-Nw",
+        "date": "2023/10/14（發布）",
+        "proof": "競選方發布的完整致詞影片，列研提白皮書及修法。"
+      },
+      {
+        "name": "審計部｜博物館發展政策白皮書核定",
+        "url": "https://www.audit.gov.tw/p/406-1000-11419%2Cr12.php?Lang=zh-tw",
+        "date": "2026年（報告）；核定2025/07/25",
+        "proof": "說明法定義務延宕及核定公布。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "博物館法及法定擬訂義務早於本任；本任完成白皮書核定，且有審計機關促請改善紀錄。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "白皮書已核定公布",
+      "documented": "審計部指出白皮書已於2025/07/25獲行政院核定公布。",
+      "remaining_or_unknown": "修法與政策成效未納入此狹義文件目標。",
+      "term": "博物館法及法定擬訂義務早於本任；本任完成白皮書核定，且有審計機關促請改善紀錄。",
+      "source_indices": [
+        1,
+        2
+      ]
+    },
+    "bulletin_topic": 8,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "文化與藝文發展",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B08-05"
+    ]
+  },
+  {
+    "id": "national-language",
+    "cat": "文化發展",
+    "title": "國家語言研究發展中心",
+    "goal": "2023/10/13 文化政見提出成立國家語言研究發展中心。",
+    "deadline": "未明訂具體日期",
+    "status": "執行中",
+    "latest": "2024/06/27 行政院再次通過中心設置條例草案，擬送立法院。",
+    "date": "2024/06/27（已查紀錄，非最新）",
+    "check": "未取得本次查核時點的三讀、公布或正式成立證據；不得推定至今未成立。",
+    "sources": [
+      {
+        "name": "賴清德競選文化願景發表會影片",
+        "url": "https://www.youtube.com/watch?v=dhNHSSnD-Nw",
+        "date": "2023/10/14（發布）",
+        "proof": "列成立國家語言研究發展中心。"
+      },
+      {
+        "name": "中央社｜政院擬設國家語言中心",
+        "url": "https://www.cna.com.tw/news/aipl/202406270198.aspx",
+        "date": "2024/06/27",
+        "proof": "前任草案、屆期不連續及本任再提案。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023/04前任已提出草案，因屆期不連續；本任2024/06再次提案。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "已取得再次提案紀錄",
+      "documented": "2024/06/27 行政院再次通過中心設置條例草案，擬送立法院。",
+      "remaining_or_unknown": "最新議事進度與成立情形尚待確認。",
+      "term": "2023/04前任已提出草案，因屆期不連續；本任2024/06再次提案。",
+      "source_indices": [
+        1,
+        2
+      ]
+    },
+    "bulletin_topic": 8,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "文化與藝文發展",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報直接對應",
+    "manifesto_ids": [
+      "B08-04"
+    ]
+  },
+  {
+    "id": "balanced-development",
+    "cat": "交通地方",
+    "title": "均衡臺灣重大建設",
+    "goal": "推動區域均衡發展及地方建設；152項為任內形成的列管範圍，非競選時的固定數量承諾。",
+    "deadline": "未明訂具體日期",
+    "status": "執行中",
+    "latest": "國發會2026/05/21表示152項重大建設已累計完成23項，預計2026年底42項。",
+    "date": "2026/05/21",
+    "check": "23項為政府列管計畫累計完成數，42項是預估；尚未查核各計畫的最初核定、開工與最新總數。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "行政院｜均衡臺灣重大建設報告",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/6902d831-f7c2-4a70-9ca6-b6254a81c867",
+        "date": "2024/12/12",
+        "proof": "任內提報六大區域與超過140項重要建設。"
+      },
+      {
+        "name": "國發會｜第141次委員會議",
+        "url": "https://www.ndc.gov.tw/nc_27_40148",
+        "date": "2026/05/21",
+        "proof": "列管152項，當時累計完成23項；年底42項為預估。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2024/12行政院提出超過140項建設；本任列管不代表全部新立案；前任延續、本任新案分別待逐案核對。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "列管計畫已有完成紀錄",
+      "documented": "國發會2026/05/21表示152項重大建設已累計完成23項，預計2026年底42項。",
+      "remaining_or_unknown": "逐案任期歸屬、最新總數及區域差距成效待查。",
+      "term": "2024/12行政院提出超過140項建設；本任列管不代表全部新立案；前任延續、本任新案分別待逐案核對。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 4,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "地方發展與交通",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B04-01"
+    ]
+  },
+  {
+    "id": "pedestrian-safety",
+    "cat": "交通地方",
+    "title": "人本交通與行人安全",
+    "goal": "建構以行人及使用者為核心的交通系統；此處追蹤具體制度及道路安全，不將前任2030目標直接當成本任競選量化承諾。",
+    "deadline": "未明訂具體日期",
+    "status": "執行中",
+    "latest": "道安總動員平臺於2024/06/24上線；行政院列出2024–2027年400億元人行安全計畫。",
+    "date": "2024年政策公告",
+    "check": "400億元屬計畫額度，不等於已支出；死亡與重傷變化及各路口改善成果須另查。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "中央社｜2024新政府政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "人本、智慧與安全交通政策方向。"
+      },
+      {
+        "name": "行政院｜行人交通安全政策",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/a398fe41-4b21-4b9f-9450-7428d4332a39",
+        "date": "2024年",
+        "proof": "2023綱領、2024–27計畫及2024/06/24平臺上線。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023年前任核定行人安全政策綱領；本任平臺上線、持續執行跨年度計畫。",
+      "verification": "V5.1 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "道安平臺已上線",
+      "documented": "道安總動員平臺於2024/06/24上線；行政院列出2024–2027年400億元人行安全計畫。",
+      "remaining_or_unknown": "工程完工、實支及事故成效另查；見數據觀察室。",
+      "term": "2023年前任核定行人安全政策綱領；本任平臺上線、持續執行跨年度計畫。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 4,
+    "review_version": "5.1（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "地方發展與交通",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B04-02"
+    ]
+  },
+  {
+    "id": "renewable-energy",
+    "cat": "能源環境",
+    "title": "第二次能源轉型｜再生能源占比",
+    "goal": "競選提出能源轉型；2026年11月20%及2030年30%是後續主管機關的量化規劃，與競選公報主題分列。",
+    "deadline": "原2025年；後續2026/11、再朝2029年努力（20%）",
+    "status": "政策變更",
+    "latest": "2025全年實際13.3%；2026/10/28經濟部長表示朝2029年20%努力。",
+    "date": "2026/10/28",
+    "check": "2025年20%為前任原訂目標；任內先提出2026年11月20%，後公開調整。2029年是新努力方向，非已達成；2030年30%是否同步修訂及2026全年實績待查。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "中央社｜2024競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政見的媒體摘要，非逐字公報。"
+      },
+      {
+        "name": "經濟部｜再生能源目標說明",
+        "url": "https://www.moeaea.gov.tw/ECW/populace/news/News.aspx?kind=9&menu_id=4360&news_id=34076",
+        "date": "2025/04",
+        "proof": "預估2026年11月起20%、2028年23.4%、2030年30%。"
+      },
+      {
+        "name": "能源署｜全國發電概況",
+        "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14437",
+        "date": "2025全年",
+        "proof": "再生能源占全國發電量13.3%。"
+      },
+      {
+        "name": "立法院｜發電結構報告",
+        "url": "https://lis.ly.gov.tw/pubhearc/ttsbooki?N151144%3A0112-0115%3A_self=",
+        "date": "2023全年數據",
+        "proof": "再生能源發電量占比9.5%。"
+      },
+      {
+        "name": "中央社｜經濟部長立院答詢",
+        "url": "https://www.cna.com.tw/news/afe/202610280133.aspx",
+        "date": "2026/10/28",
+        "proof": "部長表示朝2029年達20%努力；2026年預估突破14%。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "前任原訂2025年20%；本任調整時程。2023全年9.5%至2025全年13.3%，增加3.8個百分點；不代表全數由本任造成。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "綠電20%時程已調整",
+      "documented": "2025全年實際13.3%；2026/10/28經濟部長表示朝2029年20%努力。",
+      "remaining_or_unknown": "2026全年實績、2030年30%目標最新版本與任內新增容量待查。",
+      "term": "前任原訂2025年20%；本任調整時程。2023全年9.5%至2025全年13.3%，增加3.8個百分點；不代表全數由本任造成。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "bulletin_topic": 9,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "競選方向＋任內主管機關量化時程；分開記錄",
+    "bulletin_topic_label": "淨零與能源轉型",
+    "attribution_filter": "跨任期",
+    "timeline": [
+      "就任前｜原訂2025年20%",
+      "2025年｜主管機關預估2026年11月20%、2030年30%",
+      "2025全年｜實績13.3%",
+      "2026/10/28｜部長表示朝2029年20%努力"
+    ],
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B09-01"
+    ]
+  },
+  {
+    "id": "defense-resilience",
+    "cat": "國防外交",
+    "title": "全社會防衛韌性委員會",
+    "goal": "競選和平四支柱包含提升防衛能力；委員會是本任推動的具體措施，非公報獨立量化承諾。",
+    "deadline": "未明訂具體日期",
+    "status": "正式施行",
+    "latest": "2024/06/19宣布設置；2024/09/26已有跨部會與地方參與桌上推演。",
+    "date": "2024/09/26",
+    "check": "成立委員會及辦理活動僅證明推動紀錄，不能證明整體防衛能力或和平目標達成；較新運作資料尚未逐次查核。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "中央社｜2023和平四支柱投書",
+        "url": "https://www.cna.com.tw/news/aipl/202307050017.aspx",
+        "date": "2023/07/05",
+        "proof": "競選提出防衛、經濟、夥伴關係及兩岸政策方向。"
+      },
+      {
+        "name": "總統府｜全社會防衛韌性委員會",
+        "url": "https://www.president.gov.tw/Page/726",
+        "date": "2024/06/19",
+        "proof": "宣布設置委員會。"
+      },
+      {
+        "name": "總統府｜第2次委員會議",
+        "url": "https://www.president.gov.tw/News/28987",
+        "date": "2024/09/26",
+        "proof": "委員會運作及跨領域桌上推演。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任宣布設置與辦理推演；前任既有全民防衛制度另查。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "委員會已運作",
+      "documented": "2024/06/19宣布設置；2024/09/26已有跨部會與地方參與桌上推演。",
+      "remaining_or_unknown": "實際韌性指標、後續計畫與成果待查。",
+      "term": "本任宣布設置與辦理推演；前任既有全民防衛制度另查。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 2,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "競選方向下的任內措施（不是獨立公報承諾）",
+    "bulletin_topic_label": "和平與安全四支柱",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "任內措施／相關法制",
+    "manifesto_ids": [
+      "B02-01"
+    ]
+  },
+  {
+    "id": "defense-special-budget",
+    "cat": "國防外交",
+    "title": "國防特別採購｜原案、立法與預算",
+    "goal": "2025/11/26任內新增政策：提出2026–2033年1兆2,500億元特別採購規劃。",
+    "deadline": "2026–2033年規劃",
+    "status": "政策變更",
+    "latest": "2026/05/08三讀版本上限7,800億元，05/11公布；首年特別預算約88.106億元於05/29三讀、06/01公布。",
+    "date": "2026/06/01（已核里程碑）",
+    "check": "原案與最終法律範圍不同；7,800億元是多年上限，88.106億元是首年法定預算，均不等於實際支出或交付。行政院與立法院分列。",
+    "sources": [
+      {
+        "name": "總統府｜國安行動方案記者會",
+        "url": "https://www.president.gov.tw/NEWS/39650",
+        "date": "2025/11/26",
+        "proof": "提出2026–2033年1.25兆元規劃。"
+      },
+      {
+        "name": "立法院｜特別條例三讀議案",
+        "url": "https://ppg.ly.gov.tw/ppg/bills/latest-pass-third-readings/1150701511/process",
+        "date": "2026/05/08",
+        "proof": "不同版本併案審查及三讀。"
+      },
+      {
+        "name": "總統府｜公布特別條例",
+        "url": "https://www.president.gov.tw/Page/294/50248",
+        "date": "2026/05/11",
+        "proof": "公布制定特別條例。"
+      },
+      {
+        "name": "中央社｜首年特別預算三讀",
+        "url": "https://www.cna.com.tw/news/aipl/202605290081.aspx",
+        "date": "2026/05/29",
+        "proof": "首年法定歲出88億1057萬1000元。"
+      },
+      {
+        "name": "總統府｜公布首年特別預算",
+        "url": "https://www.president.gov.tw/Page/294/50270",
+        "date": "2026/06/01",
+        "proof": "公布115年度特別預算。"
+      },
+      {
+        "name": "中央社｜政院說明版本差異",
+        "url": "https://www.cna.com.tw/news/aipl/202605080378.aspx",
+        "date": "2026/05/08",
+        "proof": "原案1.25兆元，最終上限7800億元；涵蓋範圍不同。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任提出規劃；立法院併案審查後通過不同版本，總統公布；執行及交付另查。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "原案與立法版本不同",
+      "documented": "2026/05/08三讀版本上限7,800億元，05/11公布；首年特別預算約88.106億元於05/29三讀、06/01公布。",
+      "remaining_or_unknown": "後續年度預算、決算及可公開交付資料待查。",
+      "term": "本任提出規劃；立法院併案審查後通過不同版本，總統公布；執行及交付另查。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "bulletin_topic": 2,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "2025/11/26上任後新增政策（非2024競選承諾）",
+    "bulletin_topic_label": "和平與安全四支柱",
+    "attribution_filter": "本任行動",
+    "timeline": [
+      "2025/11/26｜總統提出原案",
+      "2026/05/08｜立法院三讀不同版本",
+      "2026/05/11｜公布特別條例",
+      "2026/05/29｜首年預算三讀",
+      "2026/06/01｜公布首年預算"
+    ],
+    "manifesto_scope": "任內措施／相關法制",
+    "manifesto_ids": [
+      "B02-01"
+    ]
+  },
+  {
+    "id": "open-government",
+    "cat": "政府治理",
+    "title": "開放政府國家行動方案",
+    "goal": "競選主張擴大公民參與、建立透明政府；行動方案為具體執行措施。",
+    "deadline": "2025–2028年方案期程（非競選明訂截止日）",
+    "status": "執行中",
+    "latest": "行政院2025/03/20聽取2025–2028年新階段方案報告，涵蓋七項承諾。",
+    "date": "2025/03/20",
+    "check": "提出方案不等於七項承諾全部落實；逐項執行進度及外部評估待查。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "中央社｜2024競選政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選政見的媒體摘要，非逐字公報。"
+      },
+      {
+        "name": "行政院｜開放政府方案",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/1d54cc87-5a13-45bd-b679-d901abbb0475",
+        "date": "2025年",
+        "proof": "七項承諾與五大領域；前期2021–2024。"
+      },
+      {
+        "name": "行政院｜院會報告",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/b5ff53a0-4441-4c04-a9f8-727a5a6c0425",
+        "date": "2025/03/20",
+        "proof": "聽取國發會新階段方案。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "前任2021–2024首期；本任2025–2028新一期，並非從零建立。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "新一期方案已提出",
+      "documented": "行政院2025/03/20聽取2025–2028年新階段方案報告，涵蓋七項承諾。",
+      "remaining_or_unknown": "七項承諾逐項成果及外部評估待查。",
+      "term": "前任2021–2024首期；本任2025–2028新一期，並非從零建立。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 3,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "政府透明與公民參與",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B03-01"
+    ]
+  },
+  {
+    "id": "youth-whitepaper",
+    "cat": "青年教育",
+    "title": "青年政策白皮書",
+    "goal": "2023/09/12競選提出制定青年政策白皮書。",
+    "deadline": "未明訂具體日期",
+    "status": "執行中",
+    "latest": "青年署第11屆第6會期業務報告表示初稿已完成，進行潤稿修訂。",
+    "date": "2026年第6會期",
+    "check": "初稿完成不等於正式核定公布；後續實施計畫另查。",
+    "sources": [
+      {
+        "name": "中央社｜0至22歲政見發表",
+        "url": "https://www.cna.com.tw/news/aipl/202309120166.aspx",
+        "date": "2023/09/12",
+        "proof": "競選提出制定白皮書。"
+      },
+      {
+        "name": "青年署｜第6會期業務概況",
+        "url": "https://www.yda.gov.tw/docDetail.aspx?docid=69735&pid=54&uid=106",
+        "date": "2026年第6會期",
+        "proof": "初稿完成，仍在修訂。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任辦理諮詢及初稿撰擬。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "完成初稿、尚在修訂",
+      "documented": "青年署第11屆第6會期業務報告表示初稿已完成，進行潤稿修訂。",
+      "remaining_or_unknown": "正式核定、公布與執行方案待查。",
+      "term": "本任辦理諮詢及初稿撰擬。",
+      "source_indices": [
+        1,
+        2
+      ]
+    },
+    "bulletin_topic": 5,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "青年與教育（0–22歲）",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "其他競選／政策來源待核",
+    "manifesto_ids": []
+  },
+  {
+    "id": "youth-mental-support",
+    "cat": "醫療健康",
+    "title": "青壯世代心理健康支持",
+    "goal": "競選提出擴大年輕族群心理健康支持與高風險轉介。",
+    "deadline": "未明訂具體日期",
+    "status": "正式施行",
+    "latest": "2024/08/01起適用年齡由15–30歲擴至15–45歲；截至2025/10底逾8萬人、逾20萬人次使用，2026年續辦。",
+    "date": "2026/01公告；使用統計至2025/10",
+    "check": "擴大年齡及提供每人3次補助已核；人次非獨立人數，不能代表療效或所有需求均獲滿足。",
+    "sources": [
+      {
+        "name": "READr｜競選心理健康政見",
+        "url": "https://2024election.readr.tw/politics/detail/7904",
+        "date": "2023/09/21",
+        "proof": "競選政見發表會之心理健康支持方向。"
+      },
+      {
+        "name": "衛福部｜15–45歲方案",
+        "url": "https://www.mohw.gov.tw/cp-2704-79415-1.html",
+        "date": "2024/07",
+        "proof": "原15–30歲擴大至45歲。"
+      },
+      {
+        "name": "衛福部｜115年續推方案",
+        "url": "https://mohw.gov.tw/cp-16-85046-1.html",
+        "date": "2026/01",
+        "proof": "截至2025/10逾8萬人及20萬人次、合作機構523至616家，2026年續推。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2023年前任先開辦；本任擴大年齡與續辦；2026年擴及持健保卡外籍人士。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "已擴大適用年齡",
+      "documented": "2024/08/01起適用年齡由15–30歲擴至15–45歲；截至2025/10底逾8萬人、逾20萬人次使用，2026年續辦。",
+      "remaining_or_unknown": "服務成效、2026最新使用量與向下延伸至小學之措施另查。",
+      "term": "2023年前任先開辦；本任擴大年齡與續辦；2026年擴及持健保卡外籍人士。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    },
+    "bulletin_topic": 6,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "競選發表會／同期報導；公報主題索引",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B10-08"
+    ]
+  },
+  {
+    "id": "immigrant-rights",
+    "cat": "多元平權",
+    "title": "新住民權益法制",
+    "goal": "公報多元與平權主題下的相關制度紀錄；尚未確認競選時有明確承諾制定本法，不能當作獨立競選承諾。",
+    "deadline": "未明訂具體日期",
+    "status": "三讀通過",
+    "latest": "2024/07/16三讀新住民基本法，08/12公布；全國法規資料庫仍標示部分或全部條文尚未生效、最後生效日未定。",
+    "date": "2026/11/30查法規頁",
+    "check": "須依行政院指定施行日及主管機關實際設置紀錄查核；法案為立院多案審議，不直接歸功個人。",
+    "sources": [
+      {
+        "name": "中選會｜第16任總統副總統選舉公報",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/01%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1/113%E5%B9%B4%E7%AC%AC16%E4%BB%BB%E7%B8%BD%E7%B5%B1%E5%89%AF%E7%B8%BD%E7%B5%B1.pdf",
+        "date": "2024/01",
+        "proof": "主題索引；細項承諾另以競選資料核對。"
+      },
+      {
+        "name": "立法院｜制定新住民基本法",
+        "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=33324&pid=242198",
+        "date": "2024/07/16",
+        "proof": "三讀通過，規範專責機關等事項。"
+      },
+      {
+        "name": "總統府｜制定新住民基本法",
+        "url": "https://www.president.gov.tw/Page/294/49583",
+        "date": "2024/08/12",
+        "proof": "公布法律。"
+      },
+      {
+        "name": "全國法規資料庫｜新住民基本法",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?kw=&pcode=D0080227",
+        "date": "2026/11/30查閱",
+        "proof": "法規頁仍標示部分或全部尚未生效。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任期間三讀與公布；前任草案、提案來源與後續施行另查。",
+      "verification": "V5.2 本次來源查核；完整沿革仍待補"
+    },
+    "quick_summary": {
+      "headline": "已三讀、公布",
+      "documented": "2024/07/16三讀新住民基本法，08/12公布；全國法規資料庫仍標示部分或全部條文尚未生效、最後生效日未定。",
+      "remaining_or_unknown": "具體競選承諾及全部條文生效與服務成果待查。",
+      "term": "本任期間三讀與公布；前任草案、提案來源與後續施行另查。",
+      "source_indices": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "bulletin_topic": 12,
+    "review_version": "5.2（新增）",
+    "commitment_source_type": "公報主題相關法制觀察；不納為已確認獨立競選承諾",
+    "bulletin_topic_label": "多元與平等",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "任內措施／相關法制",
+    "manifesto_ids": [
+      "B12-03"
+    ]
+  },
+  {
+    "id": "local-revitalization",
+    "cat": "地方交通",
+    "title": "地方創生｜2025–2028年計畫",
+    "goal": "追蹤地方創生與在地就業的相關執行措施；60億元屬政府計畫經費。",
+    "deadline": "2025–2028（計畫期程）",
+    "status": "執行中",
+    "latest": "2024/06/05核定四年計畫；規劃經費60億元。2026/09/10工作會議通過8案。",
+    "date": "2026/09/10",
+    "check": "尚缺四年期實際支出、就業及返鄉成果；通過計畫不等於創造就業。",
+    "sources": [
+      {
+        "name": "經濟部中小及新創企業署｜城鄉特色產業計畫",
+        "url": "https://wwwcdn.sme.gov.tw/article-tw-2936-13932",
+        "date": "2024/06/05核定（頁面日期待核）",
+        "proof": "列出前期計畫及本任新期核定日。"
+      },
+      {
+        "name": "國發會｜地方創生計畫",
+        "url": "https://www.ndc.gov.tw/nc_15495_37965",
+        "date": "2024年院會資料",
+        "proof": "四年期規劃經費60億元；本次可讀搜尋摘錄，原頁403。"
+      },
+      {
+        "name": "國發會｜地方創生會報工作會議",
+        "url": "https://www.twrr.ndc.gov.tw/message/big-events/",
+        "date": "2026/09/10",
+        "proof": "第57次會議通過8案。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "前任已推動地方創生，2024/06/05本任核定新一期；不可將前期成果全部列入本任。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "地方創生｜2025–2028年計畫",
+      "documented": "2024/06/05核定四年計畫；規劃經費60億元。2026/09/10工作會議通過8案。",
+      "remaining_or_unknown": "尚缺四年期實際支出、就業及返鄉成果；通過計畫不等於創造就業。",
+      "term": "前任已推動地方創生，2024/06/05本任核定新一期；不可將前期成果全部列入本任。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 4,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "地方發展與交通",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B04-03"
+    ]
+  },
+  {
+    "id": "inbound-tourism",
+    "cat": "地方交通",
+    "title": "國際觀光｜來臺旅客",
+    "goal": "追蹤國際觀光的執行紀錄及旅客統計。",
+    "deadline": "未確認競選量化期限",
+    "status": "執行中",
+    "latest": "2024年7,857,686人次；2025年8,574,547人次，年增9.12%。2025年新增3處海外觀光服務分處。",
+    "date": "2025全年",
+    "check": "2026全年尚未取得；旅客人次非不重複人數，也不等於政策獨立造成的增量。原始競選量化目標待核。",
+    "sources": [
+      {
+        "name": "交通部觀光署｜2025觀光年報：臺灣旅遊市場",
+        "url": "https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2025_htm/travel-market/taiwan.html",
+        "date": "2025全年",
+        "proof": "來臺旅客8,574,547人次、年增9.12%。"
+      },
+      {
+        "name": "交通部觀光署｜2025觀光縮影",
+        "url": "https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2025_htm/snapshot.html",
+        "date": "2025全年",
+        "proof": "新增荷蘭、美國及澳洲3處觀光服務分處。"
+      },
+      {
+        "name": "文化部統計網｜2024來臺旅客概況",
+        "url": "https://stat.moc.gov.tw/ImportantPointer_LatestDownload.aspx?sqno=58",
+        "date": "2024全年",
+        "proof": "來臺旅客7,857,686人次。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2024全年跨就任日；2025為本任完整年度。疫後復甦及其他因素也會影響旅客人數。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "國際觀光｜來臺旅客",
+      "documented": "2024年7,857,686人次；2025年8,574,547人次，年增9.12%。2025年新增3處海外觀光服務分處。",
+      "remaining_or_unknown": "2026全年尚未取得；旅客人次非不重複人數，也不等於政策獨立造成的增量。原始競選量化目標待核。",
+      "term": "2024全年跨就任日；2025為本任完整年度。疫後復甦及其他因素也會影響旅客人數。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 4,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "地方發展與交通",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B04-05"
+    ]
+  },
+  {
+    "id": "dementia-care",
+    "cat": "醫療健康",
+    "title": "失智照護3.0",
+    "goal": "追蹤失智照護相關政策，區分既有方案與本任函頒的3.0。",
+    "deadline": "2035年（新方案願景）",
+    "status": "執行中",
+    "latest": "2026/06/30函頒2026–2035年行動方案；政府稱2025年舊777目標達成。新888願景為診斷、服務、特定場域人員識能各達80%。",
+    "date": "2026/10/15",
+    "check": "新888三項實績、各指標分母及獨立驗證待查；不能將舊777視為新888達標。",
+    "sources": [
+      {
+        "name": "衛福部｜失智症防治照護政策綱領3.0",
+        "url": "https://1966.gov.tw/LTC/cp-6572-87056-207.html",
+        "date": "2026/06/30",
+        "proof": "2023/12委託研擬；2026/06/30函頒。"
+      },
+      {
+        "name": "衛福部｜行政院失智照護報告",
+        "url": "https://www.mohw.gov.tw/cp-16-88203-1.html",
+        "date": "2026/10/15",
+        "proof": "政府報告舊777結果及新888目標。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2013年起已有綱領；2023/12委託研擬3.0，本任完成函頒。舊777成果為跨任期。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "失智照護3.0",
+      "documented": "2026/06/30函頒2026–2035年行動方案；政府稱2025年舊777目標達成。新888願景為診斷、服務、特定場域人員識能各達80%。",
+      "remaining_or_unknown": "新888三項實績、各指標分母及獨立驗證待查；不能將舊777視為新888達標。",
+      "term": "2013年起已有綱領；2023/12委託研擬3.0，本任完成函頒。舊777成果為跨任期。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 6,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-02"
+    ]
+  },
+  {
+    "id": "chronic-888",
+    "cat": "醫療健康",
+    "title": "三高防治888計畫",
+    "goal": "追蹤任內量化方案；不冒稱三項80%皆為公報逐字承諾。",
+    "deadline": "2030年（政府方案）",
+    "status": "執行中",
+    "latest": "行政院2025/04/25公布2030年三項80%目標及三高相關慢性病標準化死亡率降三分之一目標；2026/11/06國健署更新代謝症候群計畫。",
+    "date": "2026/11/06",
+    "check": "三項80%實績與死亡率基準年、可比較分母待查；修訂計畫不是健康成效。",
+    "sources": [
+      {
+        "name": "行政院｜三高防治888計畫",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/6bc8beff-6a2a-4542-bd0e-255ceeda76c8",
+        "date": "2025/04/25",
+        "proof": "明列三項80%及死亡率目標。"
+      },
+      {
+        "name": "國健署｜代謝症候群防治計畫修訂",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5002&pid=20463",
+        "date": "2026/11/06",
+        "proof": "更新收案管理規則。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任公布888政策目標；既有成人健檢及慢性病照護措施不可全數歸為新增。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "三高防治888計畫",
+      "documented": "行政院2025/04/25公布2030年三項80%目標及三高相關慢性病標準化死亡率降三分之一目標；2026/11/06國健署更新代謝症候群計畫。",
+      "remaining_or_unknown": "三項80%實績與死亡率基準年、可比較分母待查；修訂計畫不是健康成效。",
+      "term": "本任公布888政策目標；既有成人健檢及慢性病照護措施不可全數歸為新增。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 6,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "健康、長照與運動",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B06-04"
+    ]
+  },
+  {
+    "id": "old-home-renovation",
+    "cat": "居住正義",
+    "title": "老宅延壽｜無障礙及電梯",
+    "goal": "追蹤改善老屋與無障礙環境之相關措施。",
+    "deadline": "2027/12/31（方案期程）",
+    "status": "正式施行",
+    "latest": "2026/03/05行政院宣布啟動；規劃50億元，補助含增設電梯等修繕。彰化2026/09/16公告受理。",
+    "date": "2026/09/16",
+    "check": "全國核定、實際完工、電梯新增及核付件數待查；受理不等於核定或完工。",
+    "sources": [
+      {
+        "name": "國土署｜老宅延壽計畫",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/news/17135",
+        "date": "2026/03/05",
+        "proof": "50億元特別預算、修繕及方案期程。"
+      },
+      {
+        "name": "彰化縣政府｜115年度老宅延壽受理",
+        "url": "https://www.chcg.gov.tw/DTO/economic/03bulletin/bulletin03_con.aspx?bull_id=438173",
+        "date": "2026/09/16",
+        "proof": "地方政府公告受理；金額依審查核定。"
+      },
+      {
+        "name": "教育部｜老宅延壽政策文宣",
+        "url": "https://www.moe.gov.tw/News_Content.aspx?n=4F8ED5441E33EA7B&s=47C157FB24CD39C7",
+        "date": "頁面日期待核",
+        "proof": "修繕包含增設電梯及無障礙改善。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任推動此方案；前任既有都市更新、無障礙補助另查。地方政府負責受理及審查。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "老宅延壽｜無障礙及電梯",
+      "documented": "2026/03/05行政院宣布啟動；規劃50億元，補助含增設電梯等修繕。彰化2026/09/16公告受理。",
+      "remaining_or_unknown": "全國核定、實際完工、電梯新增及核付件數待查；受理不等於核定或完工。",
+      "term": "本任推動此方案；前任既有都市更新、無障礙補助另查。地方政府負責受理及審查。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 10,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "居住、社福與治安",
+    "attribution_filter": "本任行動",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B10-07"
+    ]
+  },
+  {
+    "id": "older-employment",
+    "cat": "勞動權益",
+    "title": "中高齡與高齡就業",
+    "goal": "追蹤中高齡就業措施與實際服務；新一期政府目標與原始公報分列。",
+    "deadline": "2026年132,000人；2028年142,000人（方案）",
+    "status": "執行中",
+    "latest": "2025年協助125,908名就業；2026年截至3月52,104名。2026/02發布2026–2028年新計畫。2026/08中高齡勞參率69.84%、65歲以上11%。",
+    "date": "2026/10/08",
+    "check": "2026全年目標132,000人尚待全年統計；新住民就業另查，不以中高齡資料涵蓋新住民。",
+    "sources": [
+      {
+        "name": "勞動部｜就職兩周年施政資料",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/90583/post",
+        "date": "2026/05/20",
+        "proof": "2025年及2026首季協助就業人數。"
+      },
+      {
+        "name": "勞動部｜中高齡勞動力參與率",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/99470/",
+        "date": "2026/10/08",
+        "proof": "2026/08勞參率及新計畫年度目標。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2020年專法施行，2023/05前期計畫啟動，本任推出新一期。2025服務人數並非相對前任淨新增。",
+      "verification": "V5.4 新增相關執行證據；原始細項承諾待逐字核對"
+    },
+    "quick_summary": {
+      "headline": "中高齡與高齡就業",
+      "documented": "2025年協助125,908名就業；2026年截至3月52,104名。2026/02發布2026–2028年新計畫。2026/08中高齡勞參率69.84%、65歲以上11%。",
+      "remaining_or_unknown": "2026全年目標132,000人尚待全年統計；新住民就業另查，不以中高齡資料涵蓋新住民。",
+      "term": "2020年專法施行，2023/05前期計畫啟動，本任推出新一期。2025服務人數並非相對前任淨新增。",
+      "source_indices": [
+        1
+      ]
+    },
+    "bulletin_topic": 11,
+    "review_version": "5.4",
+    "commitment_source_type": "公報主題相關執行措施；非已核實獨立競選承諾",
+    "bulletin_topic_label": "勞動與職場",
+    "attribution_filter": "跨任期",
+    "manifesto_scope": "公報相關細項／其他來源",
+    "manifesto_ids": [
+      "B11-05"
+    ]
   }
 ]
