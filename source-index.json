@@ -724,6 +724,41 @@
         "item": "R8130",
         "date": "2025/12/31核定、2026年實施",
         "proof": "長照ABC與照護涵蓋率，以及家庭支持、醫照銜接等政策。"
+      },
+      {
+        "item": "R8129",
+        "date": "2025/12/31核定",
+        "proof": "2026年實施，含共生社區、醫療照顧整合；2024年底ABC據點15051處。"
+      },
+      {
+        "item": "R8131",
+        "date": "2025/12/31核定",
+        "proof": "2026年實施，含共生社區、醫療照顧整合；2024年底ABC據點15051處。"
+      },
+      {
+        "item": "R7939",
+        "date": "2025/12/31核定",
+        "proof": "2026年實施，含共生社區、醫療照顧整合；2024年底ABC據點15051處。"
+      },
+      {
+        "item": "R7941",
+        "date": "2025/12/31核定",
+        "proof": "長照3.0含社區服務、智慧輔具及身障照顧。"
+      },
+      {
+        "item": "R8128",
+        "date": "2025/12/31核定",
+        "proof": "長照3.0含社區服務、智慧輔具及身障照顧。"
+      },
+      {
+        "item": "R8181",
+        "date": "2025/12/31核定",
+        "proof": "長照3.0含社區服務、智慧輔具及身障照顧。"
+      },
+      {
+        "item": "R8183",
+        "date": "2025/12/31核定",
+        "proof": "長照3.0含社區服務、智慧輔具及身障照顧。"
       }
     ]
   },
@@ -962,6 +997,11 @@
         "item": "R7913",
         "date": "2026（政策說明）",
         "proof": "確認年度減免上限。"
+      },
+      {
+        "item": "R7898",
+        "date": "2026年",
+        "proof": "公私立大專經濟弱勢學生加碼補助最高每年5.5萬元。"
       }
     ]
   },
@@ -1005,6 +1045,16 @@
         "item": "R8102",
         "date": "2026（第5會期報告）",
         "proof": "確認2025年起推動及2026年弱勢方案。"
+      },
+      {
+        "item": "R7924",
+        "date": "2025年度",
+        "proof": "青聚點42組、300堂、4075人次；13地方政府參與公共事務深化計畫。"
+      },
+      {
+        "item": "R7926",
+        "date": "2025年度",
+        "proof": "青聚點42組、300堂、4075人次；13地方政府參與公共事務深化計畫。"
       }
     ]
   },
@@ -1212,6 +1262,11 @@
         "item": "R7893",
         "date": "2026/03/20更新",
         "proof": "2026/01/01起，子女未滿3歲可按日申請，合計30日為限。"
+      },
+      {
+        "item": "R8044",
+        "date": "2025年",
+        "proof": "小微企業符合條件有日額獎勵。"
       }
     ]
   },
@@ -1901,6 +1956,21 @@
         "item": "R7912",
         "date": "2026年第6會期",
         "proof": "初稿完成，仍在修訂。"
+      },
+      {
+        "item": "R7924",
+        "date": "2026年",
+        "proof": "青聚點50組、272堂、3810人次，支持46組青年在地行動。"
+      },
+      {
+        "item": "R7920",
+        "date": "2026年",
+        "proof": "青聚點50組、272堂、3810人次，支持46組青年在地行動。"
+      },
+      {
+        "item": "R7923",
+        "date": "2026年",
+        "proof": "青聚點50組、272堂、3810人次，支持46組青年在地行動。"
       }
     ]
   },
@@ -5245,6 +5315,11 @@
         "item": "R10519",
         "date": "現行頁列2015/12/30最後修正",
         "proof": "家庭財產、收入計算等現行條文。"
+      },
+      {
+        "item": "R10530",
+        "date": "現行法",
+        "proof": "中央及地方權責。"
       }
     ]
   },
@@ -5825,6 +5900,1614 @@
         "item": "R9214",
         "date": "2026/09/02",
         "proof": "說明早期風險框架不足及改善追蹤。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Plan_Content.aspx?n=D33B55D537402BAA&s=64BA31A5838F3BBD&sms=954974C68391B710",
+    "name": "教育部｜2026–2032年雙語教育計畫",
+    "references": [
+      {
+        "item": "R7902",
+        "date": "2026年",
+        "proof": "延續2021–2025年計畫，規劃大專英語力、國高中雙語環境與技職職場英語。"
+      },
+      {
+        "item": "R7903",
+        "date": "2026年",
+        "proof": "延續2021–2025年計畫，規劃大專英語力、國高中雙語環境與技職職場英語。"
+      }
+    ]
+  },
+  {
+    "url": "https://history.moe.gov.tw/Policy/Detail/f6f2343d-6735-4847-ad97-33e152670bb7",
+    "name": "教育部部史｜特殊教育法與第二期中程計畫",
+    "references": [
+      {
+        "item": "R7910",
+        "date": "2025/01/20修正",
+        "proof": "2023年發布第二期計畫，2025年修正，涵蓋鑑定安置及生涯轉銜等策略。"
+      },
+      {
+        "item": "R7911",
+        "date": "2025/01/20修正",
+        "proof": "2023年發布第二期計畫，2025年修正，涵蓋鑑定安置及生涯轉銜等策略。"
+      },
+      {
+        "item": "R7908",
+        "date": "2025/01/20修正",
+        "proof": "2023年發布第二期計畫，2025年修正，涵蓋鑑定安置及生涯轉銜等策略。"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL009187&kw=%E7%89%B9%E6%AE%8A%E6%95%99%E8%82%B2",
+    "name": "教育部｜特殊教育學生及幼兒鑑定辦法",
+    "references": [
+      {
+        "item": "R7910",
+        "date": "2026/04/01修正",
+        "proof": "規定鑑定、需求評估、安置及支持服務。"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL000431&kw=%E5%80%8B%E6%95%99%E8%82%B2%E9%9A%8E%E6%AE%B5%E8%BA%AB%E5%BF%83&media=print",
+    "name": "教育部｜各教育階段身心障礙學生與幼兒轉銜輔導及服務辦法",
+    "references": [
+      {
+        "item": "R7911",
+        "date": "查閱2026/11/30",
+        "proof": "要求按個別能力及轉銜需求提供支持。"
+      },
+      {
+        "item": "R8182",
+        "date": "查閱2026/11/30",
+        "proof": "要求按個別能力及轉銜需求提供支持。"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL026216&kw=36-47%E8%99%9F&media=print",
+    "name": "教育部｜補助大專校院招收及輔導身心障礙學生實施要點",
+    "references": [
+      {
+        "item": "R7908",
+        "date": "2026年更新",
+        "proof": "列有學生輔導及轉銜等補助項目。"
+      },
+      {
+        "item": "R8182",
+        "date": "2026年更新",
+        "proof": "列有學生輔導及轉銜等補助項目。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/state/7F30E01184C37F0E/130f6b11-b1d8-445c-859f-470e79e4ac15",
+    "name": "行政院｜友善校園及反毒措施",
+    "references": [
+      {
+        "item": "R7895",
+        "date": "2025年",
+        "proof": "列友善校園週、反毒宣導及兒少藥物濫用輔導資源。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=1A69C92E72F0859A",
+    "name": "教育部國教署｜新住民子女國際交流",
+    "references": [
+      {
+        "item": "R7899",
+        "date": "2026年",
+        "proof": "公開臺越跨校交流、多元文化課程等實例。"
+      },
+      {
+        "item": "R7903",
+        "date": "2026年",
+        "proof": "公開臺越跨校交流、多元文化課程等實例。"
+      }
+    ]
+  },
+  {
+    "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032037%2Fch05%2Ftype2%2Fgov46%2Fnum10%2FEg.htm&metaid=163895",
+    "name": "文化部｜地方政府國家語言發展補助要點",
+    "references": [
+      {
+        "item": "R7971",
+        "date": "2026/03/03",
+        "proof": "修正地方國家語言發展補助規則，納入語言友善環境及多元服務。"
+      },
+      {
+        "item": "R7972",
+        "date": "2026/03/03",
+        "proof": "修正地方國家語言發展補助規則，納入語言友善環境及多元服務。"
+      }
+    ]
+  },
+  {
+    "url": "https://join.gov.tw/idea/detail/5ac494fa-25af-4e8d-a80a-87c8b55a9a7d",
+    "name": "公共政策網路參與平台｜文化部回應",
+    "references": [
+      {
+        "item": "R7972",
+        "date": "2026/08/04",
+        "proof": "說明國家語言使用權及公共場域政策。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=0e328910-7d36-4c06-bc0f-e3032854c08d",
+    "name": "客委會｜客語教學績優及研討會",
+    "references": [
+      {
+        "item": "R7863",
+        "date": "2026年",
+        "proof": "列客語生活學校、沉浸教學及校訂課程等措施。"
+      }
+    ]
+  },
+  {
+    "url": "https://pr.ntnu.edu.tw/ntnunews/index.php?id=24798&mode=data",
+    "name": "師大｜114學年度客語優良教案成果",
+    "references": [
+      {
+        "item": "R7863",
+        "date": "2026/07",
+        "proof": "公布客語校訂課程及沉浸式教學優良方案學校。"
+      }
+    ]
+  },
+  {
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170006",
+    "name": "全國法規資料庫｜文化藝術獎助及促進條例",
+    "references": [
+      {
+        "item": "R7981",
+        "date": "查閱2026/11/30",
+        "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。"
+      },
+      {
+        "item": "R7974",
+        "date": "查閱2026/11/30",
+        "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。"
+      },
+      {
+        "item": "R7975",
+        "date": "查閱2026/11/30",
+        "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。"
+      },
+      {
+        "item": "R7983",
+        "date": "查閱2026/11/30",
+        "proof": "設有藝文勞動保障、文化教育、創作支持與文化科技規範。"
+      }
+    ]
+  },
+  {
+    "url": "https://esg.fsc.gov.tw/SinglePage/Policy/",
+    "name": "金管會｜綠色及轉型金融行動方案",
+    "references": [
+      {
+        "item": "R8155",
+        "date": "2024/10/29",
+        "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。"
+      },
+      {
+        "item": "R8070",
+        "date": "2024/10/29",
+        "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。"
+      },
+      {
+        "item": "R8085",
+        "date": "2024/10/29",
+        "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。"
+      },
+      {
+        "item": "R8148",
+        "date": "2024/10/29",
+        "proof": "發布綠色及轉型金融方案，導引民間資金至低碳技術及轉型。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ndc.gov.tw/nc_8456_40443",
+    "name": "國發會｜淨零公正轉型申辦計畫",
+    "references": [
+      {
+        "item": "R8086",
+        "date": "2026年",
+        "proof": "溫管基金編列2億元專款，建立跨部會申請審查及管考。"
+      },
+      {
+        "item": "R8160",
+        "date": "2026年",
+        "proof": "溫管基金編列2億元專款，建立跨部會申請審查及管考。"
+      }
+    ]
+  },
+  {
+    "url": "https://theme.ndc.gov.tw/lawout/LawContent.aspx?id=GL000499",
+    "name": "國發會｜公正轉型申請及管考作業要點",
+    "references": [
+      {
+        "item": "R8086",
+        "date": "2026年",
+        "proof": "規範部會提案、績效及補助成果考核。"
+      },
+      {
+        "item": "R8160",
+        "date": "2026年",
+        "proof": "規範部會提案、績效及補助成果考核。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/mns/populace/news/EpaperDetail.aspx?volume=20260309",
+    "name": "經濟部｜中小企業減碳輔導",
+    "references": [
+      {
+        "item": "R8159",
+        "date": "2026/03/09",
+        "proof": "2025年逾1.3萬家中小微企業接受碳健檢及轉型諮詢；2026年目標2.5萬家。"
+      },
+      {
+        "item": "R8084",
+        "date": "2026/03/09",
+        "proof": "2025年逾1.3萬家中小微企業接受碳健檢及轉型諮詢；2026年目標2.5萬家。"
+      },
+      {
+        "item": "R8079",
+        "date": "2026/03/09",
+        "proof": "2025年逾1.3萬家中小微企業接受碳健檢及轉型諮詢；2026年目標2.5萬家。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=122135",
+    "name": "經濟部｜淨零城市展雙軸轉型案例",
+    "references": [
+      {
+        "item": "R8159",
+        "date": "2026/03",
+        "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。"
+      },
+      {
+        "item": "R8083",
+        "date": "2026/03",
+        "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。"
+      },
+      {
+        "item": "R8078",
+        "date": "2026/03",
+        "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。"
+      },
+      {
+        "item": "R8079",
+        "date": "2026/03",
+        "proof": "列碳盤查、節能設備、自動化、EMS及AI輔導案例。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moeaea.gov.tw/ECW/populace/Law/Content.aspx?menu_id=21985",
+    "name": "能源署｜115年住宅家電汰舊換新節能補助",
+    "references": [
+      {
+        "item": "R8149",
+        "date": "2026年度",
+        "proof": "公告補助受理與購買期間等事項。"
+      }
+    ]
+  },
+  {
+    "url": "https://cgc.twse.com.tw/latestNews/promoteNewsArticleCh/4378",
+    "name": "證交所｜薪酬資訊揭露及鼓勵措施",
+    "references": [
+      {
+        "item": "R9076",
+        "date": "2024年",
+        "proof": "說明非主管員工薪酬揭露及董監酬金資訊規範。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.president.gov.tw/News/39755",
+    "name": "總統府｜2026行政院科技顧問會議",
+    "references": [
+      {
+        "item": "R8056",
+        "date": "2026年",
+        "proof": "說明AI新十大建設與關鍵研發、算力；2040年政策目標另列。"
+      },
+      {
+        "item": "R8057",
+        "date": "2026年",
+        "proof": "說明AI新十大建設與關鍵研發、算力；2040年政策目標另列。"
+      },
+      {
+        "item": "R8066",
+        "date": "2026年",
+        "proof": "說明AI新十大建設與關鍵研發、算力；2040年政策目標另列。"
+      }
+    ]
+  },
+  {
+    "url": "https://cbi.nstc.gov.tw/Page/DA25AE82C805449D/e89da175-1f21-47d7-93bb-291380dd1396",
+    "name": "晶創臺灣推動辦公室｜SEMICON 2026",
+    "references": [
+      {
+        "item": "R8056",
+        "date": "2026/09",
+        "proof": "說明晶創臺灣及AI新十大建設；2027年AI預算案406億元。"
+      },
+      {
+        "item": "R8055",
+        "date": "2026/09",
+        "proof": "說明晶創臺灣及AI新十大建設；2027年AI預算案406億元。"
+      },
+      {
+        "item": "R8057",
+        "date": "2026/09",
+        "proof": "說明晶創臺灣及AI新十大建設；2027年AI預算案406億元。"
+      },
+      {
+        "item": "R8066",
+        "date": "2026/09",
+        "proof": "說明晶創臺灣及AI新十大建設；2027年AI預算案406億元。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ndc.gov.tw/Content_List.aspx?n=7C95E903E6E2EA34",
+    "name": "國發會｜海外新創基地橋梁計畫",
+    "references": [
+      {
+        "item": "R8051",
+        "date": "查閱2026/11/30",
+        "proof": "東京基地2024年啟動、矽谷基地2025年啟動。"
+      },
+      {
+        "item": "R8074",
+        "date": "查閱2026/11/30",
+        "proof": "東京基地2024年啟動、矽谷基地2025年啟動。"
+      }
+    ]
+  },
+  {
+    "url": "https://changemaker.yda.gov.tw/newsContent.php?newsID=84",
+    "name": "青年署｜青聚點空間借用",
+    "references": [
+      {
+        "item": "R7924",
+        "date": "2025/03/27",
+        "proof": "公告18–35歲青年可申請借用部分據點。"
+      },
+      {
+        "item": "R7923",
+        "date": "2025/03/27",
+        "proof": "公告18–35歲青年可申請借用部分據點。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.yda.gov.tw/docDetail.aspx?docid=59172&pid=71&uid=106",
+    "name": "青年署｜青年海外見習計畫",
+    "references": [
+      {
+        "item": "R8075",
+        "date": "2025年",
+        "proof": "列新創團隊及職能培力等海外見習類別，個案補助最高150萬元。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/achievement/3906C00A86AC287C",
+    "name": "行政院｜生醫產業施政成果",
+    "references": [
+      {
+        "item": "R7937",
+        "date": "2025年度",
+        "proof": "生醫產業營業額8301億元、年增7.05%，列既有政策基礎及高齡科技方向。"
+      },
+      {
+        "item": "R8189",
+        "date": "2025年度",
+        "proof": "生醫產業營業額8301億元、年增7.05%，列既有政策基礎及高齡科技方向。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/afe/202611240300.aspx",
+    "name": "中央社｜國發會生醫產業規劃",
+    "references": [
+      {
+        "item": "R7937",
+        "date": "2026/11/24",
+        "proof": "國發會說明2030年營業額1兆元之行政目標，2025年8301億元。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/f1618406-1ed7-4e72-bd4f-d1b6faaf8381",
+    "name": "行政院｜健康臺灣深耕計畫",
+    "references": [
+      {
+        "item": "R8118",
+        "date": "2025年",
+        "proof": "2025–2029年規劃489億元，涵蓋人力、智慧醫療、永續及工作條件。"
+      },
+      {
+        "item": "R7931",
+        "date": "2025年",
+        "proof": "2025–2029年規劃489億元，涵蓋人力、智慧醫療、永續及工作條件。"
+      },
+      {
+        "item": "R7930",
+        "date": "2025年",
+        "proof": "2025–2029年規劃489億元，涵蓋人力、智慧醫療、永續及工作條件。"
+      },
+      {
+        "item": "R8115",
+        "date": "2025年",
+        "proof": "2025–2029年規劃489億元，涵蓋人力、智慧醫療、永續及工作條件。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-17-88095-1.html",
+    "name": "衛福部｜回應預算執行成效",
+    "references": [
+      {
+        "item": "R8118",
+        "date": "2026年",
+        "proof": "2026年深耕法定預算約59.7億元、補助253件；撥款依契約辦理。"
+      },
+      {
+        "item": "R7931",
+        "date": "2026年",
+        "proof": "2026年深耕法定預算約59.7億元、補助253件；撥款依契約辦理。"
+      }
+    ]
+  },
+  {
+    "url": "https://dep.mohw.gov.tw/NHIC/cp-4039-88153-116.html",
+    "name": "健保會｜116年度總額協商",
+    "references": [
+      {
+        "item": "R7932",
+        "date": "2026年",
+        "proof": "以現行費率與5.5%總額成長推估2027年底安全準備819億元、1.01個月。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=56704&pid=264510",
+    "name": "立法院｜健保安全準備財務評估",
+    "references": [
+      {
+        "item": "R7932",
+        "date": "2026年",
+        "proof": "依2026/05/06推估，2028年底安全準備可能用罄；未納入特定韌性預算部分。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/Page/448DE008087A1971/dc6a7c9b-ca9d-4bac-9bf2-def14a6e7728",
+    "name": "行政院｜護理人力政策整備12項策略",
+    "references": [
+      {
+        "item": "R9350",
+        "date": "2024年",
+        "proof": "教育部自113年起增加10%護理培育員額；國考第三次自112年開始。"
+      }
+    ]
+  },
+  {
+    "url": "https://dep.mohw.gov.tw/PRO/cp-2731-86236-120.html",
+    "name": "衛福部｜白鷺安居社宅長照合建",
+    "references": [
+      {
+        "item": "R7939",
+        "date": "2026年",
+        "proof": "跨機關合建社宅與平價住宿式長照機構，已動土。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/aipl/202608200111.aspx",
+    "name": "中央社｜2027年總預算案",
+    "references": [
+      {
+        "item": "R9071",
+        "date": "2026/08/20",
+        "proof": "行政院通過2027年預算案，整體國防經費1兆1225億元；送立院審議。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.gov.tw/News_Content_26_574274",
+    "name": "我的E政府｜急難紓困方案",
+    "references": [
+      {
+        "item": "R8196",
+        "date": "查閱2026/11/30",
+        "proof": "列急難紓困、急難救助與申請途徑。"
+      },
+      {
+        "item": "R10514",
+        "date": "查閱2026/11/30",
+        "proof": "列急難紓困、急難救助與申請途徑。"
+      }
+    ]
+  },
+  {
+    "url": "https://dep.mohw.gov.tw/DOSAASW/fp-594-5082-103.html",
+    "name": "衛福部｜急難救助作業流程",
+    "references": [
+      {
+        "item": "R8196",
+        "date": "查閱2026/11/30",
+        "proof": "說明社救法第21條申請情形。"
+      },
+      {
+        "item": "R10514",
+        "date": "查閱2026/11/30",
+        "proof": "說明社救法第21條申請情形。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=98&s=123396&sms=76",
+    "name": "外交部｜2026年第三季經貿外交工作成果",
+    "references": [
+      {
+        "item": "R9073",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R7862",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9242",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9253",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9254",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9251",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      },
+      {
+        "item": "R9072",
+        "date": "2026年第3季",
+        "proof": "公布友邦企業團訪問、投資媒合及民主夥伴科技合作。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=98&s=122260&sms=76",
+    "name": "外交部｜2026年第一季經貿外交工作成果",
+    "references": [
+      {
+        "item": "R7862",
+        "date": "2026年第1季",
+        "proof": "友邦產品通路及玉山論壇活動。"
+      },
+      {
+        "item": "R9240",
+        "date": "2026年第1季",
+        "proof": "友邦產品通路及玉山論壇活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=98&s=122849&sms=76",
+    "name": "外交部｜2026年第二季經貿外交工作成果",
+    "references": [
+      {
+        "item": "R9253",
+        "date": "2026年第2季",
+        "proof": "公布日內瓦智慧醫療展與友邦經貿合作。"
+      },
+      {
+        "item": "R9243",
+        "date": "2026年第2季",
+        "proof": "公布日內瓦智慧醫療展與友邦經貿合作。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=122591&sms=74",
+    "name": "外交部｜赴友邦投資補助辦法修正",
+    "references": [
+      {
+        "item": "R9252",
+        "date": "2026/07/01施行",
+        "proof": "修正赴邦交國投資補助辦法。"
+      },
+      {
+        "item": "R9251",
+        "date": "2026/07/01施行",
+        "proof": "修正赴邦交國投資補助辦法。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mofa.gov.tw/News_Content.aspx?n=99&s=122692&sms=77",
+    "name": "外交部｜國經司、國合會例行說明",
+    "references": [
+      {
+        "item": "R9252",
+        "date": "2026年",
+        "proof": "國合會榮邦經貿辦公室成立。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mac.gov.tw/News_Content.aspx?n=05B73310C5C3A632&s=460948B57B5AFFFF&sms=1A40B00E4C745211",
+    "name": "陸委會｜兩岸對話立場",
+    "references": [
+      {
+        "item": "R9074",
+        "date": "2026年10月",
+        "proof": "重申願在平等尊嚴、不設前提下進行政府對話。"
+      },
+      {
+        "item": "R9260",
+        "date": "2026年10月",
+        "proof": "重申願在平等尊嚴、不設前提下進行政府對話。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mac.gov.tw/News_Content.aspx?n=05B73310C5C3A632&s=E224E4D1D3D5B510&sms=1A40B00E4C745211",
+    "name": "陸委會｜兩岸交流及官方機制",
+    "references": [
+      {
+        "item": "R9074",
+        "date": "2026年",
+        "proof": "政府表明對話意願，強調官方機制與政黨交流不同。"
+      },
+      {
+        "item": "R9260",
+        "date": "2026年",
+        "proof": "政府表明對話意願，強調官方機制與政黨交流不同。"
+      },
+      {
+        "item": "R9259",
+        "date": "2026年",
+        "proof": "政府表明對話意願，強調官方機制與政黨交流不同。"
+      },
+      {
+        "item": "R9240",
+        "date": "2026年",
+        "proof": "政府表明對話意願，強調官方機制與政黨交流不同。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/EduFunding_Content.aspx?n=DB65945783B1F7D3&s=3E8E4F90CE38C77B&sms=F362D4AAE872CDDE",
+    "name": "教育部｜擴大招收僑外生補助計畫",
+    "references": [
+      {
+        "item": "R7915",
+        "date": "截至114學年度第1學期",
+        "proof": "重點產業系所累計3100人、國際專修部累計17858人。"
+      },
+      {
+        "item": "R9249",
+        "date": "截至114學年度第1學期",
+        "proof": "重點產業系所累計3100人、國際專修部累計17858人。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/News_Plan_Content.aspx?n=D33B55D537402BAA&s=136C7D634F4F1801",
+    "name": "教育部｜促進國際生來臺暨留臺實施計畫",
+    "references": [
+      {
+        "item": "R7915",
+        "date": "2025年公開",
+        "proof": "規劃國際合作聯盟、海外基地、新型專班和雙聯學位。"
+      },
+      {
+        "item": "R8101",
+        "date": "2025年公開",
+        "proof": "規劃國際合作聯盟、海外基地、新型專班和雙聯學位。"
+      },
+      {
+        "item": "R9249",
+        "date": "2025年公開",
+        "proof": "規劃國際合作聯盟、海外基地、新型專班和雙聯學位。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/16d6e42f-9e7f-4004-867e-6afcaed6ae71?l=ch",
+    "name": "國科會｜鼓勵女性從事科學及技術研究專案",
+    "references": [
+      {
+        "item": "R8061",
+        "date": "2026/11/03",
+        "proof": "公告徵求支持女性科學技術研究的計畫。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.k12ea.gov.tw/Tw/News/K12eaNewsDetail?filter=9F92BBB7-0251-4CB7-BF06-82385FD996A0&id=d929ece7-75d6-46e2-ad87-5d8ca2c7c2e8",
+    "name": "國教署｜女學生STEM學習方案",
+    "references": [
+      {
+        "item": "R8061",
+        "date": "2026/05/13",
+        "proof": "公布國中小女學生科學數學學習推廣。"
+      }
+    ]
+  },
+  {
+    "url": "https://news.pts.org.tw/article/823974",
+    "name": "公視｜校園周邊人行設施調查",
+    "references": [
+      {
+        "item": "R7897",
+        "date": "2026年8月",
+        "proof": "報導民團抽查六都22校，部分道路人行道不足或不連續。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.traffic.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=4eb8263a98292f1ec8f01816e0e2aa91&id=54fa46e9e522dde4&mserno=39e5192ff77897e0ae099c1886ca9b09",
+    "name": "新北市交通局｜行人友善區及通學廊道",
+    "references": [
+      {
+        "item": "R7897",
+        "date": "2026年11月",
+        "proof": "公布多校周邊人行友善區改善。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.k12ea.gov.tw/Tw/Station/AffairDetail?filter=63F293A9-0155-41A3-97B7-46E43E4685FE&id=e70b66ca-f89e-40b3-abc6-43b7970d853c",
+    "name": "國教署｜高中職適性學習社區資源均質化",
+    "references": [
+      {
+        "item": "R8098",
+        "date": "查閱2026/11/30",
+        "proof": "方案包含國高中銜接、跨校資源共享與適性試探。"
+      },
+      {
+        "item": "R8097",
+        "date": "查閱2026/11/30",
+        "proof": "方案包含國高中銜接、跨校資源共享與適性試探。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.k12ea.gov.tw/Tw/PublickInfo/EdufundDetail?filter=588AEF47-226C-4164-95A8-EE5EA941567F&id=89dbacd5-8e88-47b7-92ec-58431b569e58",
+    "name": "國教署｜高中優質化補助要點",
+    "references": [
+      {
+        "item": "R8098",
+        "date": "2026/03/16",
+        "proof": "公告補助要點以支持就近入學及教育資源。"
+      },
+      {
+        "item": "R8097",
+        "date": "2026/03/16",
+        "proof": "公告補助要點以支持就近入學及教育資源。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/e937123a-4141-4c55-a87e-90a3698906e1",
+    "name": "國科會｜人文社會為核心建構淨零社會力計畫",
+    "references": [
+      {
+        "item": "R8059",
+        "date": "2026/10/06",
+        "proof": "2027年度徵求跨學門人文社會研究。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.edu.tw/News_Content.aspx?n=D33B55D537402BAA&s=8297BAF0EFD639E7&sms=954974C68391B710",
+    "name": "教育部｜偏鄉數位培力推動計畫",
+    "references": [
+      {
+        "item": "R8063",
+        "date": "2024–2027年計畫",
+        "proof": "第六期數位共融及培力，提供偏鄉數位學習服務。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ner.gov.tw/CultureNews/Content/26080214491323072/",
+    "name": "教育廣播電台｜樂齡數位場域",
+    "references": [
+      {
+        "item": "R8063",
+        "date": "2026/08/02",
+        "proof": "13縣市設15個樂齡學習數位示範體驗場域。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/acul/202611080161.aspx",
+    "name": "文策院成果｜中央社報導",
+    "references": [
+      {
+        "item": "R7982",
+        "date": "2026/11/08",
+        "proof": "文策院四大合資夥伴年度成果，據報帶動49億元民間投資。"
+      },
+      {
+        "item": "R7987",
+        "date": "2026/11/08",
+        "proof": "文策院四大合資夥伴年度成果，據報帶動49億元民間投資。"
+      }
+    ]
+  },
+  {
+    "url": "https://join.gov.tw/acts/detail/784c8391-7706-4ca7-b385-44070f6674fc",
+    "name": "公共政策網路參與平台｜臺流文化內容躍升計畫",
+    "references": [
+      {
+        "item": "R7982",
+        "date": "2023/08/01核定",
+        "proof": "2024至2027年計畫，列跨年度國際節目徵案與進度落後原因。"
+      },
+      {
+        "item": "R7987",
+        "date": "2023/08/01核定",
+        "proof": "2024至2027年計畫，列跨年度國際節目徵案與進度落後原因。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.taiwanplus.com/press/%E6%9C%80%E6%96%B0%E6%B6%88%E6%81%AF/%E5%93%81%E7%89%8C%E5%8B%95%E6%85%8B/175/taiwanplus%E6%9C%89%E9%97%9C%E5%A4%96%E7%95%8C%E6%8C%87%E6%95%99%E4%B9%8B%E8%AA%AA%E6%98%8E",
+    "name": "TaiwanPlus｜2026年營運說明",
+    "references": [
+      {
+        "item": "R7984",
+        "date": "2026年",
+        "proof": "自述公視自2022年6月承製，採數位為主的國際傳播策略。"
+      },
+      {
+        "item": "R7985",
+        "date": "2026年",
+        "proof": "自述公視自2022年6月承製，採數位為主的國際傳播策略。"
+      }
+    ]
+  },
+  {
+    "url": "https://twcp.moc.gov.tw/prec-u/news/content/3b6291b536414e9091516a4d05cb34f6",
+    "name": "文化部｜2026暑期文化活動",
+    "references": [
+      {
+        "item": "R7978",
+        "date": "2026年",
+        "proof": "列AR導覽、工藝與地方走讀等場館活動。"
+      },
+      {
+        "item": "R7979",
+        "date": "2026年",
+        "proof": "列AR導覽、工藝與地方走讀等場館活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://twcp.moc.gov.tw/prec-u/news/content/0e496c6eec974d8cb7446c0804092cf2",
+    "name": "文化部｜2026年國際博物館日",
+    "references": [
+      {
+        "item": "R7979",
+        "date": "2026年5月",
+        "proof": "公布13館共融設計等展會案例。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/acul/202609200181.aspx",
+    "name": "中央社｜2026全國文化會議",
+    "references": [
+      {
+        "item": "R7966",
+        "date": "2026/09/20",
+        "proof": "近500位產官學及公民代表參與，公布政策方向。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=323",
+    "name": "國健署｜高齡友善城市",
+    "references": [
+      {
+        "item": "R8185",
+        "date": "查閱2026/11/30",
+        "proof": "列無礙、暢行、安居與參與等面向。"
+      },
+      {
+        "item": "R8184",
+        "date": "查閱2026/11/30",
+        "proof": "列無礙、暢行、安居與參與等面向。"
+      },
+      {
+        "item": "R8187",
+        "date": "查閱2026/11/30",
+        "proof": "列無礙、暢行、安居與參與等面向。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19957",
+    "name": "國健署｜2026健康城市暨高齡友善城市徵件",
+    "references": [
+      {
+        "item": "R8185",
+        "date": "2026/03/26",
+        "proof": "公布地方政府評選與交流活動。"
+      },
+      {
+        "item": "R8184",
+        "date": "2026/03/26",
+        "proof": "公布地方政府評選與交流活動。"
+      },
+      {
+        "item": "R8187",
+        "date": "2026/03/26",
+        "proof": "公布地方政府評選與交流活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://crc.sfaa.gov.tw/%28X%281%29S%280wf2phdii5jrq5ajgqml42gv%29%29/Statistics/Detail/249",
+    "name": "社家署｜兒少統計",
+    "references": [
+      {
+        "item": "R7867",
+        "date": "2025年12月",
+        "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。"
+      },
+      {
+        "item": "R8178",
+        "date": "2025年12月",
+        "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。"
+      },
+      {
+        "item": "R8096",
+        "date": "2025年12月",
+        "proof": "公園附設兒童遊戲場3193家，707家提供身障兒童遊戲設施。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-7398-86183-1.html",
+    "name": "衛福部｜兒少權法修正草案預告",
+    "references": [
+      {
+        "item": "R8175",
+        "date": "2026年4月",
+        "proof": "預告修法涵蓋替代性照顧及保護管理。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mol.gov.tw/1607/1632/1633/87257/post",
+    "name": "勞動部｜2026勞動新制",
+    "references": [
+      {
+        "item": "R8044",
+        "date": "2026/01/01施行",
+        "proof": "家庭照顧假可按小時申請，育嬰留停可按日申請。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ida.gov.tw/ctlr?PRO=news.rwdNewsView&id=43451",
+    "name": "經濟部產業發展署｜新南向產業合作",
+    "references": [
+      {
+        "item": "R8054",
+        "date": "2026/11/24",
+        "proof": "公開六家企業在東南亞合作、研發及投資案例。"
+      },
+      {
+        "item": "R8048",
+        "date": "2026/11/24",
+        "proof": "公開六家企業在東南亞合作、研發及投資案例。"
+      }
+    ]
+  },
+  {
+    "url": "https://ncsd.ndc.gov.tw/Fore/News_detail/9f642101-fbdb-4b0c-9ac0-198c08448567",
+    "name": "國家永續發展委員會｜金融科技發展",
+    "references": [
+      {
+        "item": "R8069",
+        "date": "2026/02/20",
+        "proof": "金管會說明金融科技2.0推動及後續優化監理沙盒。"
+      },
+      {
+        "item": "R8071",
+        "date": "2026/02/20",
+        "proof": "金管會說明金融科技2.0推動及後續優化監理沙盒。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202606220001&menudata=ChineseMenu&mserno=201001210001&serno=201001210001",
+    "name": "新竹科學園區管理局｜高風險新創認定辦法修正",
+    "references": [
+      {
+        "item": "R8072",
+        "date": "2026/06/09修正",
+        "proof": "認定設立年限從未滿2年放寬至未滿5年。"
+      },
+      {
+        "item": "R9238",
+        "date": "2026/06/09修正",
+        "proof": "認定設立年限從未滿2年放寬至未滿5年。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ndc.gov.tw/Content_List.aspx?n=03C5EA68842C59E8",
+    "name": "國發會｜新創生態及主題式投資",
+    "references": [
+      {
+        "item": "R8076",
+        "date": "查閱2026/11/30",
+        "proof": "列主題式投資AI、智慧機器人與綠色成長等策略。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.angelinvestment.org.tw/introduction",
+    "name": "國發基金｜創業天使投資方案",
+    "references": [
+      {
+        "item": "R8076",
+        "date": "查閱2026/11/30",
+        "proof": "說明共同投資及投後輔導機制。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/MNS/POPULACE/news/News.aspx?kind=1&menu_id=40&news_id=117997",
+    "name": "經濟部｜台電電力交易平台",
+    "references": [
+      {
+        "item": "R8150",
+        "date": "2024年",
+        "proof": "台電2021年成立電力交易平台，公開引進430個分散式案場。"
+      },
+      {
+        "item": "R8152",
+        "date": "2024年",
+        "proof": "台電2021年成立電力交易平台，公開引進430個分散式案場。"
+      }
+    ]
+  },
+  {
+    "url": "https://greenliving.moenv.gov.tw/",
+    "name": "環境部｜淨零綠生活資訊平台",
+    "references": [
+      {
+        "item": "R8157",
+        "date": "2026/11/05",
+        "proof": "公布淨零易讀手冊成果。"
+      }
+    ]
+  },
+  {
+    "url": "https://ncsd.ndc.gov.tw/Fore/nsdn/about0/Work10",
+    "name": "國家永續發展委員會｜淨零綠生活",
+    "references": [
+      {
+        "item": "R8157",
+        "date": "查閱2026/11/30",
+        "proof": "列食衣住行育樂購等核定行動計畫。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moenv.gov.tw/affairs/C48FA2B/green-life-transformation/net-zero/3085.html",
+    "name": "環境部｜淨零排放關鍵戰略",
+    "references": [
+      {
+        "item": "R8082",
+        "date": "查閱2026/11/30",
+        "proof": "列風光、氫能、前瞻能源、儲能及碳捕捉等戰略。"
+      },
+      {
+        "item": "R8144",
+        "date": "查閱2026/11/30",
+        "proof": "列風光、氫能、前瞻能源、儲能及碳捕捉等戰略。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.president.gov.tw/News/40047",
+    "name": "總統府｜2026國際護師節談話",
+    "references": [
+      {
+        "item": "R7929",
+        "date": "2026/05/12",
+        "proof": "總統重申推動健康憲章。"
+      }
+    ]
+  },
+  {
+    "url": "https://mohw.gov.tw/cp-7399-86349-1.html",
+    "name": "衛福部｜NGS資料收載與FHIR",
+    "references": [
+      {
+        "item": "R8043",
+        "date": "2026/05/14",
+        "proof": "公開基因檢測資料標準化傳輸試辦。"
+      },
+      {
+        "item": "R8124",
+        "date": "2026/05/14",
+        "proof": "公開基因檢測資料標準化傳輸試辦。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nhi.gov.tw/ch/cp-2043-5885f-3166-1.html",
+    "name": "健保署｜健保資訊運用及共享政策",
+    "references": [
+      {
+        "item": "R8043",
+        "date": "2023年",
+        "proof": "自2018年鼓勵上傳醫療檢查影像。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nhri.edu.tw/News/more?id=60df58b9ec174a01be81fa7087cbd979",
+    "name": "國衛院｜人體生物資料庫整合平台年會",
+    "references": [
+      {
+        "item": "R8124",
+        "date": "2026/11/27",
+        "proof": "公布整合121萬人次生物資料庫資源。"
+      }
+    ]
+  },
+  {
+    "url": "https://mohw.gov.tw/cp-16-87002-1.html",
+    "name": "衛福部｜全國醫療資料網絡",
+    "references": [
+      {
+        "item": "R8122",
+        "date": "2026/06/22",
+        "proof": "四大臨床AI驗證中心已串聯約60家醫院。"
+      }
+    ]
+  },
+  {
+    "url": "https://iac.twaea.org.tw/industrycollege/About.aspx",
+    "name": "技專校院產業學院｜計畫簡介",
+    "references": [
+      {
+        "item": "R7916",
+        "date": "既有制度",
+        "proof": "2014年起推動產業學院，含產業師資協同教學。"
+      },
+      {
+        "item": "R8104",
+        "date": "既有制度",
+        "proof": "2014年起推動產業學院，含產業師資協同教學。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/eae5dcdc-1d44-4d61-bd63-0676ed97c242?l=ch",
+    "name": "國科會｜淨零科技創新方案",
+    "references": [
+      {
+        "item": "R8154",
+        "date": "2026年",
+        "proof": "提出淨零科技創新方案草案。"
+      },
+      {
+        "item": "R8058",
+        "date": "2026年",
+        "proof": "提出淨零科技創新方案草案。"
+      }
+    ]
+  },
+  {
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170001",
+    "name": "全國法規資料庫｜文化資產保存法",
+    "references": [
+      {
+        "item": "R7968",
+        "date": "2026/07/01修正",
+        "proof": "任內修正文化資產保存法，現行法包含無形文化資產規範。"
+      },
+      {
+        "item": "R7969",
+        "date": "2026/07/01修正",
+        "proof": "任內修正文化資產保存法，現行法包含無形文化資產規範。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/acul/202610050098.aspx",
+    "name": "中央社｜社區營造獎",
+    "references": [
+      {
+        "item": "R7980",
+        "date": "2026/10/05",
+        "proof": "報導社區營造獎得主。"
+      }
+    ]
+  },
+  {
+    "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080067",
+    "name": "全國法規資料庫｜性別平等教育法",
+    "references": [
+      {
+        "item": "R7896",
+        "date": "現行法",
+        "proof": "校園性平教育法源。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=9c7853cd-c1ab-4407-864f-26c9f709fa37",
+    "name": "客委會｜國際客家青年文化交流",
+    "references": [
+      {
+        "item": "R8040",
+        "date": "2026年",
+        "proof": "國際交流及青年文化推廣活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ner.gov.tw/CultureNews/Content/26081016114217018/",
+    "name": "國立教育廣播電臺｜大專心理健康計畫",
+    "references": [
+      {
+        "item": "R7905",
+        "date": "2026/08/10",
+        "proof": "報導135所大專院校參與及社會情緒學習。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.yonglin.org.tw/project/public-health/detail/1",
+    "name": "永齡基金會｜癌症醫療",
+    "references": [
+      {
+        "item": "R9030",
+        "date": "既有計畫",
+        "proof": "臺大癌醫中心醫院歷史。"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001542",
+    "name": "教育部｜推廣教育法規",
+    "references": [
+      {
+        "item": "R8104",
+        "date": "現行法",
+        "proof": "大專推廣教育制度。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moe.gov.tw/EduFunding_Content.aspx?n=DB65945783B1F7D3&s=4238AFD60F4272DB&sms=F362D4AAE872CDDE",
+    "name": "教育部｜技專AI教育補助",
+    "references": [
+      {
+        "item": "R8103",
+        "date": "2025年",
+        "proof": "公布核定學校及計畫。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cca.gov.tw/affairs/international/conventions/events/cop31/carbonpricing/26008.html",
+    "name": "氣候變遷署｜國際碳定價交流",
+    "references": [
+      {
+        "item": "R8158",
+        "date": "2026年",
+        "proof": "國際碳定價交流資料。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/mns/Populace/news/News.aspx?kind=1&menu_id=40&news_id=122721",
+    "name": "經濟部｜能源診斷及節能",
+    "references": [
+      {
+        "item": "R8146",
+        "date": "2026/05/18",
+        "proof": "能源診斷及節能措施。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-4343-48868-1.html",
+    "name": "衛福部｜全國物質使用調查",
+    "references": [
+      {
+        "item": "R8193",
+        "date": "2018年調查",
+        "proof": "歷史盛行率及調查口徑。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.gov.tw/News_Content_26_615200",
+    "name": "政府入口網｜低收入戶就業支持",
+    "references": [
+      {
+        "item": "R8195",
+        "date": "既有措施",
+        "proof": "就業、訓練及教育支持制度。"
+      },
+      {
+        "item": "R10536",
+        "date": "既有措施",
+        "proof": "就業、訓練及教育支持制度。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.npa.gov.tw/ch/app/news/view?id=2139&module=news&serno=09063748-96e4-40ef-80e7-47cf9561a4de",
+    "name": "警政署｜反詐宣導",
+    "references": [
+      {
+        "item": "R8186",
+        "date": "2026年8月",
+        "proof": "高齡反詐案例。"
+      }
+    ]
+  },
+  {
+    "url": "https://itaiwan.moe.gov.tw/docnews_info.php?id=15289",
+    "name": "教育部數位機會中心｜高齡反詐",
+    "references": [
+      {
+        "item": "R8186",
+        "date": "2026/07/09",
+        "proof": "地方宣導活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://crpd.sfaa.gov.tw/BulletinCtrl?bulletinId=2112&c=A&func=getBulletin&p=b_2",
+    "name": "衛福部｜CRPD第9條工作計畫",
+    "references": [
+      {
+        "item": "R8179",
+        "date": "2026/08/26",
+        "proof": "無障礙工作計畫核定。"
+      }
+    ]
+  },
+  {
+    "url": "https://ccd.nat.gov.tw/biopharm/index.php/taiwan.html",
+    "name": "國科會｜臺灣生醫產業廊帶",
+    "references": [
+      {
+        "item": "R8123",
+        "date": "既有計畫",
+        "proof": "南北生醫產業布局。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/aipl/202609280087.aspx",
+    "name": "中央社｜南港生技園區道路",
+    "references": [
+      {
+        "item": "R8123",
+        "date": "2026/09/28",
+        "proof": "南港園區道路通車。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.nstc.gov.tw/folksonomy/detail/27017634-1807-44b7-b299-d795dab6f372?l=ch",
+    "name": "國科會｜AI算力資源",
+    "references": [
+      {
+        "item": "R8060",
+        "date": "2026年11月",
+        "proof": "GPU及模型應用服務統計。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=13ea9031-4f15-4385-aa95-58f8058e9816",
+    "name": "交通部｜2026觀光圈市集",
+    "references": [
+      {
+        "item": "R8081",
+        "date": "2026年10月",
+        "proof": "地方特色商品、文化與產業展示。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=443c4673-0b56-43d8-bbb8-7f848d9bd218",
+    "name": "客委會｜海內外客家後生交流營",
+    "references": [
+      {
+        "item": "R8041",
+        "date": "2026年7月",
+        "proof": "30名海內外青年參與。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.gov.tw/News_Content_26_736944",
+    "name": "政府入口網｜家庭支持及兒少保護",
+    "references": [
+      {
+        "item": "R8174",
+        "date": "2025年公開",
+        "proof": "社會福利服務中心提供需求評估與資源連結。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.gov.tw/News_Content_26_530026",
+    "name": "政府入口網｜弱勢兒少福利",
+    "references": [
+      {
+        "item": "R8174",
+        "date": "現行資料",
+        "proof": "兒少生活、醫療及教育補助資訊。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.edu.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=F198F61333A291EA",
+    "name": "教育部｜私校兼任教師鐘點費",
+    "references": [
+      {
+        "item": "R8100",
+        "date": "2025/08/01施行",
+        "proof": "兼任教師鐘點費下限與90%差額補助。"
+      }
+    ]
+  },
+  {
+    "url": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002379",
+    "name": "教育部｜精進校務經營補助要點",
+    "references": [
+      {
+        "item": "R8100",
+        "date": "2025/12/11發布",
+        "proof": "校務治理及研究教學設施改善項目。"
+      }
+    ]
+  },
+  {
+    "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028061/ch05/type2/gov46/num13/Eg.htm",
+    "name": "行政院公報｜影音平台國際化補助",
+    "references": [
+      {
+        "item": "R7986",
+        "date": "2022/04/06",
+        "proof": "既有本土OTT輔導要點。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/56e8574f-1bb1-4fd5-99a5-b962e498a291",
+    "name": "行政院｜影視內容國際發展",
+    "references": [
+      {
+        "item": "R7986",
+        "date": "2026年",
+        "proof": "影視作品國際發行案例。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.cna.com.tw/news/afe/202503190367.aspx",
+    "name": "中央社｜菲律賓園區規劃",
+    "references": [
+      {
+        "item": "R8050",
+        "date": "2025/03/19",
+        "proof": "經濟部表示跨部會評估園區計畫。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.moea.gov.tw/Mns/cord/content/Content.aspx?menu_id=8799",
+    "name": "經濟部｜施政重點",
+    "references": [
+      {
+        "item": "R8050",
+        "date": "2026/08/07更新",
+        "proof": "列海外科技產業園區政策方向。"
+      }
+    ]
+  },
+  {
+    "url": "https://data.gov.tw/dataset/171350",
+    "name": "政府資料開放平臺｜全海域生態系調查點位",
+    "references": [
+      {
+        "item": "R8065",
+        "date": "2026/02/03更新",
+        "proof": "公開海洋生態調查點位及用途。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.mohw.gov.tw/cp-5404-85001-1.html",
+    "name": "衛福部｜性別平等推動計畫",
+    "references": [
+      {
+        "item": "R8116",
+        "date": "2026–2029年",
+        "proof": "部會性別平等計畫。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.president.gov.tw/News/39719",
+    "name": "總統府｜社福總盟餐會",
+    "references": [
+      {
+        "item": "R7861",
+        "date": "2025/12/16",
+        "proof": "總統出席社福團體活動。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ey.gov.tw/state/98B78B731CEF2DDE/3d763f51-19c5-4607-be56-317d68508811",
+    "name": "行政院｜社會救助與福利",
+    "references": [
+      {
+        "item": "R10526",
+        "date": "現行資料",
+        "proof": "社福津貼及脫貧支持制度。"
+      },
+      {
+        "item": "R10530",
+        "date": "現行資料",
+        "proof": "地方政府脫貧方案。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.president.gov.tw/News/40069",
+    "name": "總統府｜社福政策規劃",
+    "references": [
+      {
+        "item": "R10526",
+        "date": "2026年5月",
+        "proof": "成長津貼等政策規劃。"
       }
     ]
   }
