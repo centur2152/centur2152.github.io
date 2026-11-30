@@ -1,0 +1,813 @@
+[
+  {
+    "id": "sports",
+    "cat": "運動教育",
+    "title": "成立運動部",
+    "goal": "成立中央運動專責部會。",
+    "deadline": "未明訂日期",
+    "status": "實際達標",
+    "latest": "2025/09/09 正式成立運動部。",
+    "date": "2025/09/09",
+    "check": "成立部會不代表全民運動、選手待遇等所有成效均已達標。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "總統府｜運動部揭牌",
+        "url": "https://www.president.gov.tw/News/39438",
+        "date": "2025/09/09",
+        "proof": "部會已正式揭牌成立。"
+      },
+      {
+        "name": "行政院｜運動產業發展綱領報告",
+        "url": "https://www.ey.gov.tw/Page/9277F759E41CCD91/7bcce0c6-b46c-401f-8c94-134bf46b9431",
+        "date": "2026/09/03",
+        "proof": "再次確認成立日期與政策延續。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任成立：2025/09/09正式揭牌。前期籌備及立法沿革尚未逐一核驗。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已成立運動部",
+      "documented": "2025/09/09 正式揭牌。",
+      "remaining_or_unknown": "全民運動及選手待遇等成效尚待查核。",
+      "term": "本任成立；前期籌備沿革待查。",
+      "source_indices": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "housing",
+    "cat": "居住正義",
+    "title": "25萬戶社會住宅",
+    "goal": "2032 年累計興辦25萬戶社會住宅。",
+    "deadline": "2032 年",
+    "status": "部分達成",
+    "latest": "截至2026/10/31，全國累計興辦128,914戶；已完工47,687戶。[6]",
+    "date": "2026/10/31",
+    "check": "興辦包含不同建設階段，不等於已完工或可入住；包含前任累積。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "報導者｜2024總統候選人賴清德專訪",
+        "url": "https://www.twreporter.org/a/2024-election-presidential-candidates-interview-lai-ching-te",
+        "date": "2023/12（競選期間）",
+        "proof": "八年住宅政策規劃、前任累積及新增目標。"
+      },
+      {
+        "name": "內政部｜照顧百萬租屋家庭目標不變",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=340331&sms=9009",
+        "date": "2026/08/17（統計至08/14）",
+        "proof": "三項住宅政策戶數及滾動調整口徑。"
+      },
+      {
+        "name": "中央社｜116年租金補貼仍由中央負擔",
+        "url": "https://www.cna.com.tw/news/aipl/202608170098.aspx",
+        "date": "2026/08/17",
+        "proof": "交叉核對內政部公布的三項戶數。"
+      },
+      {
+        "name": "內政部｜台內國字第1130804923號（立法院公文）",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024042660/2001959124300015002.pdf",
+        "date": "2024/05/14；統計2024/04/30",
+        "proof": "全國興辦100,603戶、完工30,069戶；中央完工4,672戶、地方25,397戶。"
+      },
+      {
+        "name": "內政部｜第4季中央社宅公告招租",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343467",
+        "date": "2026/11/23；統計2026/10/31",
+        "proof": "全國興辦128,914戶、完工47,687戶；中央與地方合計。"
+      },
+      {
+        "name": "中央社｜國土署多元興辦社宅統計",
+        "url": "https://www.cna.com.tw/news/aipl/202608070274.aspx",
+        "date": "2026/08/07；統計2026/07/31",
+        "proof": "國土署稱就任後指示興辦49處14,517戶。"
+      },
+      {
+        "name": "內政部｜中央攜手地方政府落實居住正義",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=4&s=337486",
+        "date": "2026/03/25；統計2026/02/28",
+        "proof": "任內住都中心指示興辦42處、完成發包34處約11,268戶；第5期包租代管2025/10/01啟動。"
+      },
+      {
+        "name": "內政部｜114–121年社宅多元興辦目標",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=340234",
+        "date": "2026/08（統計至7月底）",
+        "proof": "2032年總存量25萬戶；2025–2032年13萬戶目標；2028年前再興辦3萬戶為第一階段，包含多元取得。"
+      },
+      {
+        "name": "國家住都中心｜友忠好室開工",
+        "url": "https://www.hurc.org.tw/hurc/docDetail?doc_id=1066&pid=10&uid=17",
+        "date": "2023/02",
+        "proof": "證明友忠好室在就職前已開工。"
+      },
+      {
+        "name": "國家住都中心｜友忠好室竣工、嘉義三案進度",
+        "url": "https://www.hurc.org.tw/hurc/docDetail?doc_id=2030&pid=10&uid=17",
+        "date": "2026/09/30",
+        "proof": "友忠好室9/21竣工、招租142戶；安寮好室2025/06開工，預計2029年第1季竣工。"
+      },
+      {
+        "name": "立法院｜內政委員會議事錄",
+        "url": "https://lis.ly.gov.tw/commreportc/ttsbookii?N150578%3A0486-0616%3A_self=",
+        "date": "第11屆第2會期",
+        "proof": "安寮好室2023/09已決標。"
+      },
+      {
+        "name": "國家住都中心｜安寮好室動土",
+        "url": "https://www.hurc.org.tw/hurc/docDetail?doc_id=1732&pid=10&uid=17",
+        "date": "2025/06",
+        "proof": "規劃141戶；本任動土但並非本任首次決標。"
+      }
+    ],
+    "metric": {
+      "value": 128914,
+      "target": 250000,
+      "unit": "戶",
+      "label": "全國累計興辦（非完工）"
+    },
+    "term_attribution": {
+      "cutoff": "2024-05-20",
+      "baseline_date": "2024-04-30",
+      "latest_date": "2026-10-31",
+      "baseline_initiated": 100603,
+      "latest_initiated": 128914,
+      "period_net_initiated": 28311,
+      "baseline_completed": 30069,
+      "latest_completed": 47687,
+      "period_net_completed": 17618,
+      "term_directed": {
+        "units": 14517,
+        "projects": 49,
+        "as_of": "2026-07-31"
+      },
+      "term_awarded": {
+        "units_approx": 11268,
+        "projects": 34,
+        "as_of": "2026-02-28"
+      },
+      "term_started": null,
+      "term_initiated_and_completed": null,
+      "inherited_completed": null,
+      "term_occupied": null,
+      "historical_initiated": 126656,
+      "historical_as_of": "2026-07-31",
+      "caveat": "期間淨差並非精確任期歸屬；含地方、前任案及統計調整。",
+      "source_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "quick_summary": {
+      "headline": "累計興辦 128,914 戶",
+      "documented": "已完工 47,687 戶；本任指示興辦 14,517 戶（不同日期）。",
+      "remaining_or_unknown": "距25萬戶興辦目標尚差121,086戶；任內新案完工總數待查。",
+      "term": "興辦期間淨增28,311戶；完工淨增17,618戶（非精確任期、含前任與地方）。",
+      "source_indices": [
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "id": "leasing",
+    "cat": "居住正義",
+    "title": "25萬戶包租代管",
+    "goal": "2032 年累計25萬戶包租代管。",
+    "deadline": "2032 年",
+    "status": "部分達成",
+    "latest": "截至2026/10/31，有效契約118,923戶。[6]",
+    "date": "2026/10/31",
+    "check": "依同一則公告口徑；不得與實體社宅完工數相混，包含前任累積。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "報導者｜2024總統候選人賴清德專訪",
+        "url": "https://www.twreporter.org/a/2024-election-presidential-candidates-interview-lai-ching-te",
+        "date": "2023/12（競選期間）",
+        "proof": "八年住宅政策規劃、前任累積及新增目標。"
+      },
+      {
+        "name": "內政部｜照顧百萬租屋家庭目標不變",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=340331&sms=9009",
+        "date": "2026/08/17（統計至08/14）",
+        "proof": "三項住宅政策戶數及滾動調整口徑。"
+      },
+      {
+        "name": "中央社｜116年租金補貼仍由中央負擔",
+        "url": "https://www.cna.com.tw/news/aipl/202608170098.aspx",
+        "date": "2026/08/17",
+        "proof": "交叉核對內政部公布的三項戶數。"
+      },
+      {
+        "name": "內政部｜立法院預算書面報告（第29頁）",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2024042546/40813270000042512002.pdf",
+        "date": "統計2024/03/31",
+        "proof": "有效契約75,572戶；累計媒合103,389戶，兩者不同。"
+      },
+      {
+        "name": "國土署｜包租代管121年目標25萬戶",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/clear/17906",
+        "date": "2026/11/17；統計2026/10/31",
+        "proof": "有效契約118,923戶。"
+      },
+      {
+        "name": "內政部｜中央攜手地方政府落實居住正義",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?Create=1&n=4&s=337486",
+        "date": "2026/03/25；統計2026/02/28",
+        "proof": "任內住都中心指示興辦42處、完成發包34處約11,268戶；第5期包租代管2025/10/01啟動。"
+      },
+      {
+        "name": "國土署｜第三季中央社會住宅招租",
+        "url": "https://www.nlma.gov.tw/ch/titlelist/news/17634",
+        "date": "2026/08；統計2026/07/31",
+        "proof": "有效契約116,390戶，前版保留作歷史值。"
+      }
+    ],
+    "metric": {
+      "value": 118923,
+      "target": 250000,
+      "unit": "戶",
+      "label": "有效契約（全國）"
+    },
+    "term_attribution": {
+      "baseline_date": "2024-03-31",
+      "baseline_active": 75572,
+      "latest_date": "2026-10-31",
+      "latest_active": 118923,
+      "period_net_active": 43351,
+      "term_new_unique_households": null,
+      "phase5_start": "2025-10-01",
+      "historical_active": 116390,
+      "source_indices": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "quick_summary": {
+      "headline": "有效契約 118,923 戶",
+      "documented": "2025/10/01 啟動第5期包租代管。",
+      "remaining_or_unknown": "距25萬戶目標尚差131,077戶；首次受惠家戶待查。",
+      "term": "兩時點有效契約淨增43,351戶，非任內首次受惠數。",
+      "source_indices": [
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "id": "rent",
+    "cat": "居住正義",
+    "title": "50萬戶租金補貼",
+    "goal": "2032 年租金補貼達50萬戶。",
+    "deadline": "2032 年",
+    "status": "實際達標",
+    "latest": "內政部公布租金補貼戶數937,336戶，已超過原數量門檻。",
+    "date": "2026/08/14",
+    "check": "只判定此統計時點的戶數門檻；不代表2032年仍維持、所有家庭均受益。政府表示三軌戶數會滾動調整。 達標僅指當期數量；尚不能判定2032年最終承諾完成。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "報導者｜2024總統候選人賴清德專訪",
+        "url": "https://www.twreporter.org/a/2024-election-presidential-candidates-interview-lai-ching-te",
+        "date": "2023/12（競選期間）",
+        "proof": "八年住宅政策規劃、前任累積及新增目標。"
+      },
+      {
+        "name": "內政部｜照顧百萬租屋家庭目標不變",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=340331&sms=9009",
+        "date": "2026/08/17（統計至08/14）",
+        "proof": "三項住宅政策戶數及滾動調整口徑。"
+      },
+      {
+        "name": "中央社｜116年租金補貼仍由中央負擔",
+        "url": "https://www.cna.com.tw/news/aipl/202608170098.aspx",
+        "date": "2026/08/17",
+        "proof": "交叉核對內政部公布的三項戶數。"
+      },
+      {
+        "name": "中央社｜行政院2023–2024租金補貼報告",
+        "url": "https://www.cna.com.tw/news/ahel/202403070165.aspx",
+        "date": "2024/03/07；統計2024/02/29",
+        "proof": "2022年開始辦理，2023年續辦，截至2024/02核定逾43萬戶。"
+      },
+      {
+        "name": "內政部｜租金補貼及社宅包租代管政策已核定超過65萬戶",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=317224&sms=9009",
+        "date": "2024/06/28；統計2024/05/31",
+        "proof": "2023/07起受理至2024/05底核定54萬戶；跨就任日，不是就職前精確基準。"
+      },
+      {
+        "name": "中央社｜內政部推住宅三政策完善需求",
+        "url": "https://www.cna.com.tw/news/aipl/202611240069.aspx",
+        "date": "2026/11/24",
+        "proof": "國土署表示目前租金補貼約照顧75萬戶，與前版核定統計口徑未確認一致。"
+      }
+    ],
+    "metric": {
+      "value": 937336,
+      "target": 500000,
+      "unit": "戶",
+      "label": "公告補貼戶數"
+    },
+    "term_attribution": {
+      "baseline_date": "2024-02-29",
+      "baseline_approved_approx": 430000,
+      "cross_transition_approved_approx": 540000,
+      "previous_reported": 937336,
+      "latest_reported_approx": 750000,
+      "latest_report_date": "2026-11-24",
+      "net_change": null,
+      "term_first_time_recipients": null,
+      "caveat": "核定與現領、不同受理期不可直接相減。",
+      "source_indices": [
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    "quick_summary": {
+      "headline": "當期戶數已超過50萬",
+      "documented": "2026/08/14 公告937,336戶；11/24另稱約75萬戶，口徑未確認一致。",
+      "remaining_or_unknown": "2032年是否維持及本任首次受惠戶數仍待確認。",
+      "term": "前任已開辦；不同年度與核定／現領口徑不直接相減。",
+      "source_indices": [
+        3,
+        5,
+        7
+      ]
+    }
+  },
+  {
+    "id": "tax",
+    "cat": "居住正義",
+    "title": "囤房稅2.0",
+    "goal": "推動房屋稅全國歸戶及差別稅率。",
+    "deadline": "未明訂日期",
+    "status": "正式施行",
+    "latest": "2024/07/01 施行；2025/05 起開徵。",
+    "date": "2025/05",
+    "check": "2023/12 已三讀、2024/01 公布，皆在賴清德就任前。僅認定制度上路，不代表房價下降。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "財政部｜房屋稅2.0改革背景",
+        "url": "https://www.mof.gov.tw/house/multiplehtml/da6028e8cab84c9183107d09cfaa9e6c",
+        "date": "頁面未標明發布日",
+        "proof": "2023/12/19三讀、2024/01/03公布、2024/07/01上路、2025/05開徵。"
+      }
+    ],
+    "metric": null,
+    "timeline": [
+      "2023/12/19｜三讀通過（就任前）",
+      "2024/01/03｜公布（就任前）",
+      "2024/07/01｜正式施行",
+      "2025/05｜依新制開徵",
+      "居住負擔與空屋改善｜尚未查核"
+    ],
+    "term_attribution": {
+      "note": "跨任期：2023/12三讀、2024/01公布；本任2024/07施行及2025/05首次開徵。前任立法、本任施行；不等於本任新立法。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "新制已施行並開徵",
+      "documented": "2024/07/01 施行；2025/05首次依新制開徵。",
+      "remaining_or_unknown": "房價、空屋與居住負擔成效尚未查核。",
+      "term": "前任三讀與公布；本任施行，不是本任新立法。",
+      "source_indices": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "nurse",
+    "cat": "醫療健康",
+    "title": "三班護病比（入法與落實）",
+    "goal": "支持三班護病比入法；另曾承諾就任兩年內完成。",
+    "deadline": "2026/05（入法）",
+    "status": "三讀通過",
+    "latest": "2026/05/08 三讀，05/15 公布；總統宣布2027/05/20起分階段實施。",
+    "date": "2026/05/15",
+    "check": "兩年內入法的狹義承諾已完成，但本平台將立法里程碑與醫院實際達標分開，不計入實際達標數。新制依公告時程分階段施行；不代表目前所有醫院都符合標準。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "中央社｜醫療法三讀三班護病比入法",
+        "url": "https://www.cna.com.tw/news/ahel/202605080360.aspx",
+        "date": "2026/05/08",
+        "proof": "兩年入法承諾與三讀結果。"
+      },
+      {
+        "name": "立法院｜醫療法修正案議案進度",
+        "url": "https://ppg.ly.gov.tw/ppg/bills/latest-pass-third-readings/1150701509/process",
+        "date": "2026/05/08",
+        "proof": "修法議案及三讀進度。"
+      },
+      {
+        "name": "總統府｜護師節慶祝大會",
+        "url": "https://www.president.gov.tw/NEWS/40047",
+        "date": "2026/05/12",
+        "proof": "宣布2027/05/20分階段實施。"
+      },
+      {
+        "name": "衛福部｜醫療機構設置標準修正草案公告",
+        "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032104%2Fch08%2Ftype3%2Fgov70%2Fnum29%2FEg.htm&metaid=166174",
+        "date": "2026/06/09",
+        "proof": "確認5/15修法公布及配套草案。"
+      },
+      {
+        "name": "公視｜三班護病比明年5/20起實施",
+        "url": "https://news.pts.org.tw/article/808014",
+        "date": "2026/05/12",
+        "proof": "交叉核對分階段時程及護理團體意見。"
+      }
+    ],
+    "metric": null,
+    "timeline": [
+      "2026/05/08｜立法院三讀通過",
+      "2026/05/15｜總統公布修法",
+      "2026/06/09｜衛福部預告配套修正草案",
+      "2027/05/20｜宣布分階段實施起日（尚未到期）",
+      "各醫院實際達標率｜待查證"
+    ],
+    "term_attribution": {
+      "note": "本任三讀與公布；正式施行及實際醫院達標另計，不混用。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已三讀、已公布",
+      "documented": "2026/05/08 三讀；05/15公布。",
+      "remaining_or_unknown": "2027/05/20預定分階段實施；醫院實際達標率待查。",
+      "term": "本任完成入法；尚未正式施行。",
+      "source_indices": [
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  {
+    "id": "cancer-fund",
+    "cat": "醫療健康",
+    "title": "百億癌症新藥基金",
+    "goal": "建立百億元規模癌症新藥支持機制。",
+    "deadline": "未明訂日期",
+    "status": "部分達成",
+    "latest": "健保署公布專款預算100億元，截至2026年6月累計申報30.85億元。",
+    "date": "2026/06",
+    "check": "專款合計100億元已有證據，但專款不必然等同獨立基金；申報不等於核付或療效。暫列部分達成。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德提成立百億癌症新藥基金",
+        "url": "https://www.cna.com.tw/news/aipl/202309210127.aspx",
+        "date": "2023/09/21",
+        "proof": "競選期間基金承諾。"
+      },
+      {
+        "name": "健保署｜115年第2季癌症新藥暫時性支付專款公開資訊",
+        "url": "https://www.nhi.gov.tw/ch/cp-20673-fd7fc-4184-1.html",
+        "date": "2026/10/20統計；費用至06月",
+        "proof": "2025、2026各50億元；累計申報30.85億元。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "2025及2026年專款為本任期間預算；實際申報與核付分開，前期制度沿革待補。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "專款預算100億元",
+      "documented": "2025、2026各50億元；至2026/06申報30.85億元。",
+      "remaining_or_unknown": "獨立基金、實際核付及療效仍待確認；申報非核付。",
+      "term": "兩年專款屬本任預算，前期沿革待補。",
+      "source_indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "cancer-mortality",
+    "cat": "醫療健康",
+    "title": "癌症死亡率降低三分之一",
+    "goal": "2030年癌症標準化死亡率降低三分之一。",
+    "deadline": "2030 年",
+    "status": "待查證",
+    "latest": "尚未整理可比較的基準年及最新年齡標準化死亡率。",
+    "date": "2026/11/30 查核缺口",
+    "check": "需先確認承諾使用的統計定義與基準年，再與死因統計比較，不可用單一年死亡人數取代。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德提成立百億癌症新藥基金",
+        "url": "https://www.cna.com.tw/news/aipl/202309210127.aspx",
+        "date": "2023/09/21",
+        "proof": "競選期間提出2030年癌症死亡率目標。"
+      },
+      {
+        "name": "總統府｜醫師節慶祝大會",
+        "url": "https://www.president.gov.tw/News/40475",
+        "date": "2026/11/07",
+        "proof": "重申癌症標準化死亡率降低三分之一。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "須取得就任前及本任同口徑死亡率，避免把長期下降趨勢全數歸因本任。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已提出死亡率目標",
+      "documented": "2030年標準化死亡率降低三分之一；本版尚未核驗成果。",
+      "remaining_or_unknown": "缺基準年及同口徑死亡率，無法判斷實際進度。",
+      "term": "本任變化與長期趨勢尚未拆分。",
+      "source_indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "ltc",
+    "cat": "醫療健康",
+    "title": "長照3.0",
+    "goal": "推動長照3.0，擴大服務及照護量能。",
+    "deadline": "未明訂整體完成日期",
+    "status": "正式施行",
+    "latest": "行政院2025/12/31核定十年計畫，自2026年起正式實施。",
+    "date": "2026/01",
+    "check": "已上路不等於所有服務目標已完成；後續查涵蓋率、人力及住宿機構量能。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "衛福部｜長照十年計畫3.0",
+        "url": "https://1966.gov.tw/LTC/cp-6572-85008-207.html",
+        "date": "2026/03/09更新",
+        "proof": "2025/12/31核定，2026年正式實施。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "長照3.0於本任核定上路；前任長照2.0服務量能與3.0新增受惠須分列。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "長照3.0 已上路",
+      "documented": "2025/12/31核定，2026年正式實施。",
+      "remaining_or_unknown": "服務涵蓋率、人力及住宿量能尚待查核。",
+      "term": "本任核定上路；長照2.0既有與3.0新增量能待分列。",
+      "source_indices": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "mental",
+    "cat": "醫療健康",
+    "title": "100處社區心理衛生中心",
+    "goal": "四年完成建置100處社區心理衛生中心。",
+    "deadline": "四年（起算點待核）",
+    "status": "待查證",
+    "latest": "本版未取得全國最新實際運作處數及一致統計。",
+    "date": "2026/11/30 查核缺口",
+    "check": "須確認正式設置與實際服務的定義、四年起算點及各縣市清冊。 本版僅確認承諾彙整，尚無足夠執行成果證據。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "就任前既有中心、本任新設與實際運作處數均待查；不得直接以全國累計作本任新增。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已收錄100處承諾",
+      "documented": "尚無足夠證據核驗建置及運作數。",
+      "remaining_or_unknown": "缺全國運作清冊、最新處數及四年起算點。",
+      "term": "前任既有、本任新設與實際運作數均待查。",
+      "source_indices": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "childcare",
+    "cat": "家庭社福",
+    "title": "0–6歲國家一起養2.0",
+    "goal": "擴大平價托育、育兒補助及家庭支持。",
+    "deadline": "未明訂整體完成日期",
+    "status": "正式施行",
+    "latest": "行政院列出育兒與托育補助措施，部分措施自2024年起實施。",
+    "date": "政策頁（發布日待核）",
+    "check": "部分補助自2024年1月起已實施，不能全部歸於本任；仍需查名額、可及性與家長負擔。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      },
+      {
+        "name": "報導者｜賴清德總統候選人專訪",
+        "url": "https://www.twreporter.org/a/2024-election-presidential-candidates-interview-lai-ching-te",
+        "date": "2023/12（競選期間）",
+        "proof": "承諾推動育兒政策2.0。"
+      },
+      {
+        "name": "行政院｜0-6歲國家一起養2.0",
+        "url": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/1edab400-96b1-479d-919d-8ee14340fd26",
+        "date": "政策頁；發布日待核",
+        "proof": "列出育兒及托育措施；整體成效尚待查核。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "部分措施就任前已施行；就任前名額與補貼、任內新增名額及首次受益戶待查。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已有育兒與托育措施",
+      "documented": "部分措施2024年起實施。",
+      "remaining_or_unknown": "新增托育名額、可及性、家庭負擔及首次受益戶待查。",
+      "term": "部分措施就任前已施行；本任新增數尚未確認。",
+      "source_indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "industry",
+    "cat": "經濟外交",
+    "title": "五大信賴產業",
+    "goal": "發展半導體、AI、軍工、安控及次世代通訊。",
+    "deadline": "未明訂整體完成日期",
+    "status": "執行中",
+    "latest": "2026年國慶談話表示持續推動，並納入13項核心戰略產業。",
+    "date": "2026/10/10",
+    "check": "官方談話可證明政策方向持續，不能單獨證明投資或產業成果；需補預算執行與KPI。",
+    "sources": [
+      {
+        "name": "總統府｜第十六任總統就職演說",
+        "url": "https://www.president.gov.tw/Page/700",
+        "date": "2024/05/20",
+        "proof": "就職演說所列政策方向。"
+      },
+      {
+        "name": "總統府｜2026國慶演說",
+        "url": "https://www.president.gov.tw/NEWS/40414",
+        "date": "2026/10/10",
+        "proof": "產業政策方向。"
+      },
+      {
+        "name": "中央社｜賴總統：要打造護國群山",
+        "url": "https://www.cna.com.tw/news/aipl/202610100083.aspx",
+        "date": "2026/10/10",
+        "proof": "五大信賴產業納入13項戰略產業。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "本任提出或延續的政策方向，不等於本任新增投資、產值、就業或完工。基準及歸屬待查。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "官方持續推動產業方向",
+      "documented": "2026/10/10國慶談話列入13項核心戰略產業。",
+      "remaining_or_unknown": "實際投資、產值、就業與預算執行成果待查。",
+      "term": "政策方向不等於本任新增投資或產值。",
+      "source_indices": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "cptpp",
+    "cat": "經濟外交",
+    "title": "爭取加入CPTPP",
+    "goal": "積極爭取加入區域經濟整合。",
+    "deadline": "未承諾入會日期",
+    "status": "執行中",
+    "latest": "2026/11/14報導顯示仍處爭取入會階段。",
+    "date": "2026/11/14",
+    "check": "原話是積極爭取而非保證入會；正式入會須其他成員同意，不以尚未入會判定違約。",
+    "sources": [
+      {
+        "name": "總統府｜第十六任總統就職演說",
+        "url": "https://www.president.gov.tw/Page/700",
+        "date": "2024/05/20",
+        "proof": "就職演說所列政策方向。"
+      },
+      {
+        "name": "中央社｜台灣申入CPTPP",
+        "url": "https://www.cna.com.tw/news/aopl/202611140012.aspx",
+        "date": "2026/11/14",
+        "proof": "仍處爭取海外支持階段。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "跨任期持續爭取，須將原申請、任內談判行動及正式入會分開；本版未完成全量沿革。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "仍在爭取入會",
+      "documented": "2026/11/14報導仍處爭取支持階段。",
+      "remaining_or_unknown": "尚未正式入會；原承諾是爭取，並未保證入會日。",
+      "term": "跨任期延續，原申請與任內談判尚待拆分。",
+      "source_indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "fraud",
+    "cat": "治安治理",
+    "title": "打擊詐騙",
+    "goal": "持續打擊詐騙、黑金、槍毒。",
+    "deadline": "未明訂量化目標",
+    "status": "待查證",
+    "latest": "本版尚未完成跨年度詐騙案數及財損同口徑比較。",
+    "date": "2026/11/30 查核缺口",
+    "check": "案件數可能受通報、定義與統計期間影響；應另查法制、查緝成果及財損。 本版僅確認承諾彙整，尚無足夠執行成果證據。",
+    "sources": [
+      {
+        "name": "中央社｜賴清德新政府上路：10大政見彙整",
+        "url": "https://www.cna.com.tw/news/aipl/202405200061.aspx",
+        "date": "2024/05/20",
+        "proof": "競選承諾之媒體彙整；非逐字原文。"
+      }
+    ],
+    "metric": null,
+    "term_attribution": {
+      "note": "須以就任前及任內同口徑案件、財損與人口基準比較；不得將累計查緝量當成本任成效。",
+      "verification": "沿用前版來源；尚未完整查核"
+    },
+    "quick_summary": {
+      "headline": "已收錄打詐承諾",
+      "documented": "本版尚未核驗法制、查緝及統計成果。",
+      "remaining_or_unknown": "缺跨年度同口徑案件數、財損及查緝比較。",
+      "term": "任內變化與前任基準尚未確認。",
+      "source_indices": [
+        1
+      ]
+    }
+  }
+]
